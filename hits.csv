@@ -1071,6 +1071,41 @@ hit_id,fight_id,t_s,valid,identity_p,contact_s,cameras,flags
 5777,nhrl_dec26pro_12lb/EX-bce57b09b30546b0,22.036,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
 5778,nhrl_dec26pro_12lb/EX-bce57b09b30546b0,34.616,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
 5779,nhrl_dec26pro_12lb/EX-bce57b09b30546b0,45.816,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5936,nhrl_dec26pro_12lb/EX-c02393f7e3524188,15.8292,0,0.0,0.233,"[""Cage-1-Overhead-High""]","[""not seen after the contact: thrown, hidden or carried, not measured"", ""not seen after the contact: thrown, hidden or carried, not measured""]"
+5937,nhrl_dec26pro_12lb/EX-c02393f7e3524188,22.7695,0,0.0,0.567,[],"[""contact lasted 0.57 s: a push or a pin, not one impact""]"
+5938,nhrl_dec26pro_12lb/EX-c02393f7e3524188,23.9874,1,0.0,0.3,"[""Cage-1-Overhead-High""]","[""not seen after the contact: thrown, hidden or carried, not measured""]"
+5939,nhrl_dec26pro_12lb/EX-c02393f7e3524188,30.0434,0,0.0,0.6,[],"[""contact lasted 0.60 s: a push or a pin, not one impact""]"
+5940,nhrl_dec26pro_12lb/EX-c02393f7e3524188,43.657,1,0.0,0.201,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5941,nhrl_dec26pro_12lb/EX-c02393f7e3524188,44.1075,1,0.0,0.234,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5942,nhrl_dec26pro_12lb/EX-c02393f7e3524188,49.2292,1,0.0,0.167,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5943,nhrl_dec26pro_12lb/EX-c02393f7e3524188,70.695,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5944,nhrl_dec26pro_12lb/EX-c02393f7e3524188,72.155,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5945,nhrl_dec26pro_12lb/EX-c02393f7e3524188,74.235,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5946,nhrl_dec26pro_12lb/EX-c02393f7e3524188,75.3553,1,0.0,0.083,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.23 s later)"", ""impact time from the audio click: 75.392 s (sd 9 ms)""]"
+5947,nhrl_dec26pro_12lb/EX-c02393f7e3524188,75.7057,1,0.0,0.083,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.02 s later)"", ""impact time from the audio click: 75.392 s (sd 9 ms)""]"
+5948,nhrl_dec26pro_12lb/EX-c02393f7e3524188,79.4761,1,0.0,0.234,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.07 s later)"", ""impact time from the audio click: 79.860 s (sd 9 ms)""]"
+5949,nhrl_dec26pro_12lb/EX-c02393f7e3524188,82.1455,1,0.0,0.067,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.03 s later)""]"
+5950,nhrl_dec26pro_12lb/EX-c02393f7e3524188,84.5645,1,0.0,0.067,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5951,nhrl_dec26pro_12lb/EX-c02393f7e3524188,85.3987,1,0.0,0.234,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.20 s later)"", ""impact time from the audio click: 85.078 s (sd 9 ms)""]"
+5952,nhrl_dec26pro_12lb/EX-c02393f7e3524188,86.3497,1,0.0,0.034,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.03 s later)""]"
+5953,nhrl_dec26pro_12lb/EX-c02393f7e3524188,87.9513,1,0.0,0.3,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5954,nhrl_dec26pro_12lb/EX-c02393f7e3524188,88.7521,1,0.0,0.133,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5955,nhrl_dec26pro_12lb/EX-c02393f7e3524188,99.2626,1,0.0,0.067,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5956,nhrl_dec26pro_12lb/EX-c02393f7e3524188,109.723,1,0.0,0.167,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5957,nhrl_dec26pro_12lb/EX-c02393f7e3524188,119.4994,1,0.0,0.033,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5958,nhrl_dec26pro_12lb/EX-c02393f7e3524188,122.5024,1,0.0,0.134,"[""Cage-1-Overhead-High"", ""contact""]","[""impact time from the audio click: 122.456 s (sd 9 ms)""]"
+5959,nhrl_dec26pro_12lb/EX-c02393f7e3524188,125.9392,1,0.0,0.267,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.07 s later)"", ""impact time from the audio click: 125.958 s (sd 9 ms)""]"
+5960,nhrl_dec26pro_12lb/EX-c02393f7e3524188,129.2425,1,0.0,0.101,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.10 s later)"", ""impact time from the audio click: 128.880 s (sd 9 ms)""]"
+5961,nhrl_dec26pro_12lb/EX-c02393f7e3524188,137.2005,1,0.0,0.234,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5962,nhrl_dec26pro_12lb/EX-c02393f7e3524188,138.6185,1,0.0,0.067,"[""Cage-1-Overhead-High"", ""contact""]","[""impact time from the audio click: 138.518 s (sd 9 ms)""]"
+5963,nhrl_dec26pro_12lb/EX-c02393f7e3524188,145.9258,1,0.0,0.167,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.07 s later)"", ""impact time from the audio click: 146.050 s (sd 9 ms)""]"
+5964,nhrl_dec26pro_12lb/EX-c02393f7e3524188,156.7366,1,0.0,0.133,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.07 s later)""]"
+5965,nhrl_dec26pro_12lb/EX-c02393f7e3524188,158.9889,1,0.0,0.233,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.17 s later)""]"
+5966,nhrl_dec26pro_12lb/EX-c02393f7e3524188,160.1901,1,0.0,0.134,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.03 s later)""]"
+5967,nhrl_dec26pro_12lb/EX-c02393f7e3524188,164.2608,1,0.0,0.067,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5968,nhrl_dec26pro_12lb/EX-c02393f7e3524188,169.2158,1,0.0,0.134,"[""Cage-1-Overhead-High"", ""contact""]","[""impact time from the audio click: 169.179 s (sd 9 ms)""]"
+5969,nhrl_dec26pro_12lb/EX-c02393f7e3524188,173.435,1,,,[],"[""heard, not seen: weapon B fell with the robots together; no velocity change measured""]"
+5970,nhrl_dec26pro_12lb/EX-c02393f7e3524188,181.695,1,,,[],"[""heard, not seen: weapon B fell with the robots together; no velocity change measured""]"
 5762,nhrl_dec26pro_12lb/EX-c61b5a9e027d48d0,7.4098,0,0.0,0.5687,[],"[""contact lasted 0.57 s: a push or a pin, not one impact""]"
 5763,nhrl_dec26pro_12lb/EX-c61b5a9e027d48d0,13.184,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
 5764,nhrl_dec26pro_12lb/EX-c61b5a9e027d48d0,18.5209,1,0.0,0.167,"[""Cage-1-Overhead-High"", ""contact""]",[]
@@ -1225,6 +1260,23 @@ hit_id,fight_id,t_s,valid,identity_p,contact_s,cameras,flags
 4011,nhrl_dec26pro_12lb/W-9,68.67,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
 4012,nhrl_dec26pro_12lb/W-9,75.5954,1,0.0,0.6337,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.30 s later)""]"
 4013,nhrl_dec26pro_12lb/W-9,78.15,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5926,nhrl_dec26pro_30lb/W-12,2.853,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5927,nhrl_dec26pro_30lb/W-12,4.713,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5928,nhrl_dec26pro_30lb/W-12,7.513,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5929,nhrl_dec26pro_30lb/W-12,9.173,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5930,nhrl_dec26pro_30lb/W-12,11.053,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5931,nhrl_dec26pro_30lb/W-12,19.753,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5932,nhrl_dec26pro_30lb/W-12,22.7157,1,0.0,0.133,"[""Cage-1-Overhead-High"", ""contact""]",[]
+5933,nhrl_dec26pro_30lb/W-12,48.499,1,0.0,0.067,"[""Cage-1-Overhead-High""]",[]
+5934,nhrl_dec26pro_30lb/W-12,48.8823,1,0.0,0.067,"[""Cage-1-Overhead-High""]",[]
+5935,nhrl_dec26pro_30lb/W-12,144.5823,0,0.0,0.567,[],"[""contact lasted 0.57 s: a push or a pin, not one impact""]"
+5971,nhrl_dec26pro_30lb/W-13,3.4043,1,0.0,0.1,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.03 s later)""]"
+5972,nhrl_dec26pro_30lb/W-13,5.355,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5973,nhrl_dec26pro_30lb/W-13,7.195,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5974,nhrl_dec26pro_30lb/W-13,11.721,1,0.0,0.233,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.07 s later)""]"
+5975,nhrl_dec26pro_30lb/W-13,22.255,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
+5924,nhrl_dec26pro_30lb/W-14,4.0091,1,0.0,0.167,"[""Cage-1-Overhead-High"", ""contact""]","[""measured through the contact, at first touch, after-hit from when the robots parted (0.07 s later)""]"
+5925,nhrl_dec26pro_30lb/W-14,24.9467,1,0.0,0.134,"[""Cage-1-Overhead-High"", ""contact""]",[]
 3118,nhrl_feb26_12lb/EX-2fb9b326c7a34ed2,19.8721,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
 3119,nhrl_feb26_12lb/EX-2fb9b326c7a34ed2,25.0521,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"
 3120,nhrl_feb26_12lb/EX-2fb9b326c7a34ed2,29.3321,1,,,[],"[""heard, not seen: weapon A fell with the robots together; no velocity change measured""]"

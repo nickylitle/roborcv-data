@@ -413,6 +413,7 @@ nhrl_nov26pro_12lb/W-4,nhrl_nov26pro_12lb,W-4,12,1,Caldera 12,skywalker,JD,skywa
 nhrl_nov26pro_12lb/W-5,nhrl_nov26pro_12lb,W-5,12,1,Bumbleblitz,Grandeur,JD,Grandeur,2026-11-08T02:35:27.630000+00:00,181.37,"[""Cage-1-Ceiling-High""]",0.1.0
 nhrl_nov26pro_30lb/W-6,nhrl_nov26pro_30lb,W-6,30,1,Black Rose,Dark Khaos,JD,Dark Khaos,2026-11-08T02:45:16.190000+00:00,180.81,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_12lb/W-6,nhrl_nov26pro_12lb,W-6,12,1,skywalker,Grandeur,KO,skywalker,2026-11-08T03:09:56.660000+00:00,161.34,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_dec26pro_12lb/EX-c02393f7e3524188,nhrl_dec26pro_12lb,EX-c02393f7e3524188,12,1,Buzzzz-Kill,Void,JD,Buzzzz-Kill,2026-12-05T16:43:44.740000+00:00,180.26,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/EX-7967963c89c743ad,nhrl_dec26pro_12lb,EX-7967963c89c743ad,12,1,skywalker,Sievert,TO,skywalker,2026-12-05T16:52:50.680000+00:00,80.32,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/EX-1c613628ac684671,nhrl_dec26pro_12lb,EX-1c613628ac684671,12,1,Robo-Cat,Blue Marlin,JD,Blue Marlin,2026-12-05T16:59:35+00:00,180.0,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/EX-04a95c68d0254d04,nhrl_dec26pro_12lb,EX-04a95c68d0254d04,12,1,Grandeur,Maximizer,TO,Maximizer,2026-12-05T17:08:24.960000+00:00,26.04,"[""Cage-1-Overhead-High""]",0.1.0
@@ -437,5 +438,8 @@ nhrl_dec26pro_12lb/W-11,nhrl_dec26pro_12lb,W-11,12,1,Lotteri,Buzzzz-Kill,JD,Lott
 nhrl_dec26pro_12lb/W-10,nhrl_dec26pro_12lb,W-10,12,1,Blue Marlin,Maximizer,JD,Blue Marlin,2026-12-06T01:21:46.830000+00:00,180.17,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/W-9,nhrl_dec26pro_12lb,W-9,12,1,Infrared,skywalker,KO,skywalker,2026-12-06T01:30:03.160000+00:00,90.84,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/W-8,nhrl_dec26pro_12lb,W-8,12,1,Pramheda,Pyre,JD,Pyre,2026-12-06T01:36:42.920000+00:00,175.08,"[""Cage-1-Overhead-High""]",0.1.0
+nhrl_dec26pro_30lb/W-13,nhrl_dec26pro_30lb,W-13,30,1,Goose,Spartan 30,JD,Spartan 30,2026-12-06T01:46:21.020000+00:00,135.98,"[""Cage-1-Overhead-High""]",0.1.0
+nhrl_dec26pro_30lb/W-12,nhrl_dec26pro_30lb,W-12,30,1,Gargantuan,ARES,JD,ARES,2026-12-06T02:03:23.770000+00:00,180.23,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/W-13,nhrl_dec26pro_12lb,W-13,12,1,Blue Marlin,Lotteri,KO,Lotteri,2026-12-06T02:32:26.790000+00:00,90.21,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_dec26pro_12lb/W-12,nhrl_dec26pro_12lb,W-12,12,1,Pyre,skywalker,KO,Pyre,2026-12-06T02:44:26.120000+00:00,103.88,"[""Cage-1-Overhead-High""]",0.1.0
+nhrl_dec26pro_30lb/W-14,nhrl_dec26pro_30lb,W-14,30,1,ARES,Spartan 30,KO,Spartan 30,2026-12-06T03:09:50.810000+00:00,42.19,"[""Cage-1-Overhead-High""]",0.1.0
