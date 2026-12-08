@@ -21,6 +21,31 @@ Impulse taken per hit, unresolved hits counted as limits (317 fights, 3,292 hits
 - **Translational energy received** in resolved hits: 12 lb median 13 J (p90 58 J), 30 lb 15 J (104 J).
   Only about half of 12 lb hits and a quarter of 30 lb hits resolve, so a typical hit moves the struck
   robot's body by a few joules at most.
+- **Where 3 lb hits land, and bite depth.** On robots whose front is known, 60% of hits land on the
+  front, 31% on a side and **8% [7, 10] on the rear**, about 0.44 rear hits per robot per fight. Rear
+  hits close as fast as the rest (p90 2.4 m/s, no difference). Bite per tooth taken as uniform from 0
+  to the gap closed between two tooth strikes, the strike rate from the attacker's own tone just before
+  the hit (its tones at other hits, or all 3 lb tones, where it has none at that hit):
+
+  | Weapons taken as | Bite per hit p90 | p99 | Rear bite in 1 fight in 100 | in 1 five-fight event in 100 |
+  |---|---|---|---|---|
+  | 1 tooth (upper limit) | 7.0 mm | 16 mm | 14 mm | 25 mm |
+  | 2 teeth | 3.7 mm | 8.4 mm | 7 mm | 12 mm |
+
+  **Horizontal weapons bite deeper than vertical ones** (high-energy hits only, the attacker's weapon at
+  80% of its top speed or more; 4% of hits fall below that): horizontals spin slower (median 12,300 rpm
+  against 14,300). Per hit p99: horizontal 16 mm with 1 tooth, 9 mm with 2; vertical 13 and 6.5. Against
+  one kind of opponent a robot takes about 0.4 high-energy rear hits per fight, so the rear bite reached
+  1 fight in 100 is **horizontal 12 mm (1 tooth) or 7 mm (2 teeth), vertical 10 or 5 mm**; over a
+  five-fight event, horizontal 18 or 10.5 mm, vertical 15 or 7.5 mm. Hits that visibly threw the struck
+  robot (1.5 m/s or more) bite about 10% deeper at the tail. Script: `bite_split.py` (local).
+  The deepest bites come from slow weapons: half of 1-tooth bites past 20 mm are big undercutters and
+  horizontals at 6,500 to 8,000 rpm closing at 2.5 to 4 m/s. Tip speeds from the top tone and a rough
+  diameter (video blob for horizontal blades, type ranges otherwise): median 202 mph; vertical spinners
+  225, undercutters 235. Tones putting a tip above 400 mph are read as 2-tooth strikes (8 robots);
+  tones putting it under 125 mph are not used (11 robots, mostly small weapons). The weapon diameter
+  does not enter the bite. Scripts: `roborcv_data/stats/bite_depth.py`, `bite_rpm.py`,
+  `closing_common.py` (local).
 - **Weapons mostly glance off.** In 82% of measured hits the weapon loses under 3% of its speed. A
   weapon's tone dropping is not a measure of energy delivered, but it does say the weapon connected
   (see Weapons: bites).
@@ -102,6 +127,33 @@ Impulse taken per hit, unresolved hits counted as limits (317 fights, 3,292 hits
 - **Walls stop launches, not finishes:** launches at a wall 0.48x [0.30, 0.72] as often; stops are not
   rarer there.
 
+## Undercutters: what winning ones do differently (168 robot-fights, 29 robots, December 2026)
+
+Same undercutter, its wins against its own losses (17 robots; 12 at 3 lb), Benjamini-Hochberg q:
+- **Drives at the opponent more:** closing share +5.5 points [2.4, 8.5] (q 0.03; 3 lb +6.9).
+- **Stays off the walls:** wall share -8.9 points [-14.8, -3.4] (3 lb -12.8 [-19.0, -6.5], q 0.008),
+  centre share +8.8 (3 lb +11.7, q 0.008), pinned share -11.2 points [-17.1, -5.6] (q 0.03).
+- **Fewer, chosen exchanges:** it starts more of them (+20 points [5, 34]) and has fewer hits a minute
+  (-2.0 [-4.0, 0.0]); neither passes the multiple-test correction.
+- **No difference:** top speed, sprint speed, acceleration, closing speed, hit speed, turn direction.
+- Losses come against stronger opponents (strength -0.86 lower in wins), and being at a wall or pinned
+  is partly the result of losing. Read these as what a winning fight looks like, not proven causes.
+
+Strong against weak undercutters (Bradley-Terry strength, 20 robots with 2+ measured fights):
+- **Stronger ones accelerate harder:** p90 acceleration rho +0.54 [+0.22, +0.79] (q 0.04, both event
+  halves agree). Top speed does not separate them (rho +0.06).
+- **At 3 lb, stronger ones are pinned less:** rho -0.62 [-0.81, -0.28] (q 0.004, 14 robots).
+
+**Strong undercutters spin up faster; their weapons are not faster.** Each spin-up to 90% of plateau
+is weighted by how likely its tone is the undercutter's (tone-owner fit), so uncertain owners count for
+less instead of being dropped (94 robot-fights, 24 robots):
+- Robot strength against its mean spin-up time: rho -0.54 [-0.82, -0.11] (both event halves -0.49 and
+  -0.43); **at 3 lb rho -0.71 [-0.89, -0.31]** (q 0.002, 12 robots).
+- 3 lb: the strongest third (ColdSnap, Zenith, John Undercutter, Murphys Law) reach 90% in a median
+  0.88 s, the weakest third 1.20 s.
+- Weapon pitch shows no link with strength (rho -0.18 [-0.57, +0.23]).
+- The same robot spins up no faster in its wins than in its losses: spin-up is the hardware, not the day.
+
 ## Matchups (all BrettZone results, 2023 to 2026, 5,839 fights)
 
 Win chance for two equally strong robots (robot strength fitted per year):
@@ -125,22 +177,37 @@ Win chance for two equally strong robots (robot strength fitted per year):
   (74% move the target). Biting costs the attacker nothing visible: no weapon failure within 10 s after
   any of 268 bites.
 - **Energy a weapon loses per bite, as a distribution (design for the tail, not the average).** Of the
-  weapon tones heard at a hit, 29% [25, 33] show a real bite (over 5% of their energy lost); the rest
-  belong to the other robot or glanced. Among bites (1,787 readings at video hits, 2026 fights; random
-  moments with the robots apart give the chance falls, taken out):
+  weapon tones heard at a hit, 21% [17, 25] show a real bite (over 5% of their energy lost); the rest
+  belong to the other robot or glanced. Among bites (1,892 readings at video hits; the drop is searched
+  within 0.3 s of the hit, and chance falls, read at random moments with the robots apart, are taken out):
 
   | Energy lost per bite | p50 | p75 | p90 | p95 | p99 |
   |---|---|---|---|---|---|
-  | All weights | 0.32 [0.29, 0.36] | 0.44 | 0.56 [0.51, 0.61] | 0.61 | 0.73 [0.59, 0.81] |
-  | Speed kept | 0.83 | 0.75 | 0.66 | 0.62 | 0.52 |
-  | 3 lb | 0.32 | 0.45 | 0.56 | 0.58 | 0.66 [0.54, 0.85] |
-  | 12 lb | 0.30 | 0.43 | 0.53 | 0.61 | 0.75 [0.55, 0.77] |
+  | All weights | 0.33 [0.30, 0.39] | 0.46 | 0.56 [0.51, 0.61] | 0.61 | 0.66 [0.59, 0.76] |
+  | Speed kept | 0.82 | 0.74 | 0.66 | 0.62 | 0.58 |
+  | 3 lb | 0.32 | 0.47 | 0.57 | 0.63 | 0.67 [0.57, 0.85] |
+  | 12 lb | 0.32 | 0.44 | 0.55 | 0.61 | 0.65 [0.55, 0.76] |
 
-  **One bite in six loses half the weapon's energy or more** (0.17 [0.12, 0.24]; 3 lb 0.18, 12 lb 0.12);
-  about one in a hundred loses three quarters (the speed halves). 30 lb is too uncertain to quote.
-  Horizontal weapons (undercutters and horizontal spinners, 79 readings, nearly all 12 lb) may lose more:
-  p50 0.41 and p90 0.73 [0.41, 0.77], against verticals' 0.32 and 0.57 [0.50, 0.63]. A weapon stopped
-  outright counts as a failure, not here.
+  **One bite in five loses half the weapon's energy or more** (0.19 [0.12, 0.25]; 3 lb 0.21, 12 lb 0.15);
+  losing three quarters (the speed halved) is rare. 30 lb is too uncertain to quote. Horizontal weapons
+  may lose more (few readings). A weapon stopped outright counts as a failure, not here.
+- **Closing speed before a hit, for sizing bite.** The rate the centre-to-centre gap shrinks 0.3 to
+  0.1 s before each video hit (3,862 hits, 532 fights; sound-only hits and pushes left out; 90%
+  intervals over fights). Where a robot's tracked position jumps in that window (102 hits, faster than
+  the class can drive), the gap's robust slope over 0.5 to 0.1 s is used; 3 hits stay too fast and are
+  dropped. Before this, the tails included jumps up to 19.5 m/s:
+
+  | Weight | p50 | p75 | p90 | p95 | p99 | Not closing |
+  |---|---|---|---|---|---|---|
+  | 3 lb | 0.78 m/s [0.73, 0.84] | 1.6 | 2.35 [2.2, 2.5] | 2.9 [2.7, 3.1] | 3.85 [3.7, 4.0] | 19% |
+  | 12 lb | 0.75 | 1.7 | 2.6 [2.5, 2.8] | 3.25 | 4.2 [4.0, 4.5] | 27% |
+  | 30 lb | 0.25 | 1.3 | 2.45 [2.1, 2.8] | 3.4 | 4.8 [4.4, 5.3] | 41% |
+
+  Bite per tooth is closing speed / (teeth × rev/s): a 2-tooth weapon at 12,000 rpm sees 6 mm at the
+  3 lb p90 and 10 mm at the p99. The p90 hardly changes with weight; the p99 grows with it. This is the
+  centres' speed, not the tooth's: a robot turning into the hit adds its turn rate times the weapon's
+  reach, and a hit time a few tenths off mixes in the approach. A slower-reading 0.5 to 0.1 s window
+  gives 3 lb p90 1.75 and p99 3.1.
 - **Spin-up:** to be at 90% speed for the first contact in 90% of fights, reach 90% within 2.4 s
   [2.1, 2.8] of the start at 3 lb, 2.1 s [1.95, 2.27] at 12 lb and **1.2 s [0.98, 1.55] at 30 lb**,
   where a quarter of weapons are not at speed by first contact.
