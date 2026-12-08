@@ -35,10 +35,17 @@ nhrl_jun24_3lb/W-57,nhrl_jun24_3lb,W-57,3,2,Jelly Baby,Radix,JD,Jelly Baby,2024-
 nhrl_jun24_12lb/W-8,nhrl_jun24_12lb,W-8,12,1,BumbleBlitz,Grim Ripper 12lb,KO,BumbleBlitz,2024-06-23T00:29:48+00:00,164.0,"[""Cage-1-Overhead-High""]",0.2.0
 nhrl_jun24_30lb/W-5,nhrl_jun24_30lb,W-5,30,1,Anxietii,Phenomenon,TO,Phenomenon,2024-06-23T01:14:59+00:00,19.0,"[""Cage-1-Overhead-High""]",0.2.0
 nhrl_jun24_3lb/W-62,nhrl_jun24_3lb,W-62,3,2,Jelly Baby,WarHard,JD,WarHard,2024-06-23T02:27:22+00:00,180.0,"[""Cage-2-Overhead-High""]",0.1.0
+nhrl_sep24_3lb/EX-a4d41fbb605f49bd,nhrl_sep24_3lb,EX-a4d41fbb605f49bd,3,2,ACRO,Bloody Mary,TO,ACRO,2024-09-14T13:12:43+00:00,109.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_sep24_12lb/EX-95aab320f5294f62,nhrl_sep24_12lb,EX-95aab320f5294f62,12,1,Carmen,KillaJoule,TO,Carmen,2024-09-14T14:44:16+00:00,38.0,"[""Cage-1-Overhead-High""]",0.2.0
 nhrl_sep24_12lb/EX-076af559263142f4,nhrl_sep24_12lb,EX-076af559263142f4,12,1,Maximizer,KaZaA The Third,TO,Maximizer,2024-09-14T15:09:28+00:00,128.0,"[""Cage-1-Overhead-High""]",0.2.0
+nhrl_sep24_3lb/EX-31d80c7114fe4724,nhrl_sep24_3lb,EX-31d80c7114fe4724,3,5,Chubby Tabby,Swarm,TO,Chubby Tabby,2024-09-14T15:20:37+00:00,52.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_sep24_3lb/EX-af85630fe789468b,nhrl_sep24_3lb,EX-af85630fe789468b,3,2,Silent Spring,Bloody Mary,TO,Silent Spring,2024-09-14T15:59:30+00:00,48.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_sep24_12lb/EX-54080874a2b241aa,nhrl_sep24_12lb,EX-54080874a2b241aa,12,1,Maximizer,Blue Marlin,JD,Maximizer,2024-09-14T17:37:19+00:00,180.0,"[""Cage-1-Overhead-High""]",0.2.0
+nhrl_sep24_3lb/EX-ff642d9dfd7c457d,nhrl_sep24_3lb,EX-ff642d9dfd7c457d,3,2,Impact Lab,Jump Shot,JD,Jump Shot,2024-09-14T17:43:27+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_sep24_3lb/W-13,nhrl_sep24_3lb,W-13,3,2,RAID-0,Jump Shot,KO,Jump Shot,2024-09-14T19:16:39+00:00,117.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_sep24_12lb/W-8,nhrl_sep24_12lb,W-8,12,1,Maximizer,Creature,KO,Creature,2024-09-15T00:31:47+00:00,146.0,"[""Cage-1-Overhead-High""]",0.2.0
+nhrl_oct24_3lb/EX-b28188977b6d4043,nhrl_oct24_3lb,EX-b28188977b6d4043,3,9fc6ef8be4934135,Comet,Chicken Bot Pie,TO,Comet,2024-10-26T14:53:51+00:00,10.0,[],0.2.0
+nhrl_oct24_3lb/W-1,nhrl_oct24_3lb,W-1,3,6,Dr. Popper,Taurine,KO,Taurine,2024-10-26T19:58:49+00:00,80.0,"[""Cage-6-Overhead-High""]",0.2.0
 nhrl_dec24_3lb/EX-ff07186592cd4937,nhrl_dec24_3lb,EX-ff07186592cd4937,3,2,PRAMH3DA,Scurryfest,JD,Scurryfest,2024-12-07T14:14:44+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_dec24_30lb/EX-89fcf263d8ea4381,nhrl_dec24_30lb,EX-89fcf263d8ea4381,30,4,BeeForce,Anxietii,KO,BeeForce,2024-12-07T14:15:49+00:00,129.0,"[""Cage-4-Overhead-High""]",0.2.0
 nhrl_dec24_3lb/EX-32e79dc81f8e4449,nhrl_dec24_3lb,EX-32e79dc81f8e4449,3,2,Red Panda,Radix,JD,Radix,2024-12-07T15:03:43+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
@@ -106,15 +113,32 @@ nhrl_apr25_3lb/W-38,nhrl_apr25_3lb,W-38,3,5,Basics,Anomalv,TO,Anomalv,2025-04-05
 nhrl_apr25_3lb/W-51,nhrl_apr25_3lb,W-51,3,5,Anomalv,Wreck Creation,JD,Wreck Creation,2025-04-05T21:38:20+00:00,180.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_apr25_30lb/W-4,nhrl_apr25_30lb,W-4,30,1,Anxietii,Alan,TO,Anxietii,2025-04-06T00:26:13+00:00,80.0,"[""Cage-1-Overhead-High""]",0.2.0
 nhrl_apr25_30lb/W-6,nhrl_apr25_30lb,W-6,30,1,Anxietii,Lil Lash,KO,Anxietii,2025-04-06T01:25:43+00:00,123.0,"[""Cage-1-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-c273c2d0832840a6,nhrl_may25_3lb,EX-c273c2d0832840a6,3,6,TurboFIEND,Liberator,TO,TurboFIEND,2025-05-03T13:48:47+00:00,20.0,"[""Cage-6-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-b2d0bbe725554615,nhrl_may25_3lb,EX-b2d0bbe725554615,3,6,Grim Ripper,Phobos,KO,Grim Ripper,2025-05-03T13:57:00+00:00,114.0,"[""Cage-6-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-6092a871a8fa407d,nhrl_may25_3lb,EX-6092a871a8fa407d,3,6,ColdSnap,Lilac,TO,ColdSnap,2025-05-03T14:17:00+00:00,85.0,"[""Cage-6-Overhead-High""]",0.2.0
 nhrl_may25_12lb/EX-bc1fa17a1bef46a2,nhrl_may25_12lb,EX-bc1fa17a1bef46a2,12,4,KillaJoule,Traiano,TO,KillaJoule,2025-05-03T14:37:13+00:00,12.0,"[""Cage-4-Overhead-High""]",0.2.0
 nhrl_may25_12lb/EX-45ceeffe0f10442e,nhrl_may25_12lb,EX-45ceeffe0f10442e,12,4,Grim Ripper (12lb),Leonardo,TO,Grim Ripper (12lb),2025-05-03T15:11:42+00:00,129.0,"[""Cage-4-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-b7f6c06866044289,nhrl_may25_3lb,EX-b7f6c06866044289,3,5,Under Destruction,Grim Ripper,JD,Under Destruction,2025-05-03T16:20:34+00:00,180.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-6d774912b7994954,nhrl_may25_3lb,EX-6d774912b7994954,3,5,Huey,Redshift,KO,Redshift,2025-05-03T16:47:59+00:00,140.0,[],0.2.0
 nhrl_may25_12lb/EX-ebdc391a4fbc4b49,nhrl_may25_12lb,EX-ebdc391a4fbc4b49,12,4,Maximizer,KillaJoule,TO,Maximizer,2025-05-03T17:00:54+00:00,44.0,"[""Cage-4-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-2e229617fb454d7d,nhrl_may25_3lb,EX-2e229617fb454d7d,3,5,Air-Jail,ColdSnap,TO,ColdSnap,2025-05-03T17:04:49+00:00,104.0,[],0.2.0
+nhrl_may25_3lb/EX-94fcfc07710749b9,nhrl_may25_3lb,EX-94fcfc07710749b9,3,5,Vapor Trail,Bad Luck,JD,Vapor Trail,2025-05-03T17:21:40+00:00,181.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-5a26040ff02843e7,nhrl_may25_3lb,EX-5a26040ff02843e7,3,5,Bagheera,:3,TO,Bagheera,2025-05-03T18:25:12+00:00,51.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_may25_12lb/EX-2a867b3bac234682,nhrl_may25_12lb,EX-2a867b3bac234682,12,1,KillaJoule,That’s a lot of TPU,JD,That’s a lot of TPU,2025-05-03T18:43:46+00:00,180.0,"[""Cage-1-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-a2d2bfb4c72e4152,nhrl_may25_3lb,EX-a2d2bfb4c72e4152,3,5,Project LiftOff,TAILSPIN,TO,TAILSPIN,2025-05-03T18:49:15+00:00,40.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-92a84a907a9543b6,nhrl_may25_3lb,EX-92a84a907a9543b6,3,6,Bad Luck,Cookie Crumbler,JD,Bad Luck,2025-05-03T19:01:00+00:00,180.0,"[""Cage-6-Overhead-High""]",0.2.0
+nhrl_may25_3lb/EX-f147dcabe7fd4ac2,nhrl_may25_3lb,EX-f147dcabe7fd4ac2,3,5,Grim Ripper,Gyro,JD,Grim Ripper,2025-05-03T19:04:56+00:00,180.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_may25_3lb/W-23,nhrl_may25_3lb,W-23,3,6,Snowdrift,Bad Luck,JD,Snowdrift,2025-05-03T19:37:05+00:00,180.0,"[""Cage-6-Overhead-High""]",0.2.0
 nhrl_may25_3lb/W-21,nhrl_may25_3lb,W-21,3,5,Grim Ripper,Galaxy Destroyer,JD,Grim Ripper,2025-05-03T20:07:46+00:00,181.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_may25_3lb/W-31,nhrl_may25_3lb,W-31,3,6,ColdSnap,UH... help!!,TO,ColdSnap,2025-05-03T20:07:55+00:00,45.0,"[""Cage-6-Overhead-High""]",0.2.0
 nhrl_may25_12lb/W-4,nhrl_may25_12lb,W-4,12,4,Maximizer,Junkernaut,KO,Maximizer,2025-05-03T20:20:26+00:00,140.0,"[""Cage-4-Overhead-High""]",0.2.0
 nhrl_may25_12lb/W-6,nhrl_may25_12lb,W-6,12,4,Grim Ripper (12lb),Caldera 12,KO,Caldera 12,2025-05-03T20:37:52+00:00,174.0,"[""Cage-4-Overhead-High""]",0.2.0
+nhrl_may25_3lb/W-47,nhrl_may25_3lb,W-47,3,6,Pinevictus,ColdSnap,KO,ColdSnap,2025-05-03T20:51:40+00:00,109.0,"[""Cage-6-Overhead-High""]",0.2.0
 nhrl_may25_3lb/W-34,nhrl_may25_3lb,W-34,3,5,Vapor Trail,TAILSPIN,JD,Vapor Trail,2025-05-03T20:54:39+00:00,180.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_may25_3lb/W-42,nhrl_may25_3lb,W-42,3,5,Jelly Baby,Grim Ripper,KO,Jelly Baby,2025-05-03T21:07:18+00:00,128.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_may25_3lb/W-55,nhrl_may25_3lb,W-55,3,6,Ironhide,ColdSnap,KO,ColdSnap,2025-05-03T21:28:58+00:00,142.0,"[""Cage-6-Overhead-High""]",0.2.0
+nhrl_may25_fs/EX-d4dd5dca2fd04281,nhrl_may25_fs,EX-d4dd5dca2fd04281,3,6,Liberator,Phobos,JD,Liberator,2025-05-03T22:03:46+00:00,180.0,"[""Cage-6-Overhead-High""]",0.2.0
+nhrl_may25_fs/EX-87e97835f75c43ba,nhrl_may25_fs,EX-87e97835f75c43ba,3,6,Huey,OpenHELL,JD,Huey,2025-05-03T22:15:16+00:00,180.0,"[""Cage-6-Overhead-High""]",0.2.0
 nhrl_may25_12lb/W-10,nhrl_may25_12lb,W-10,12,1,Maximizer,Carolina Reaper,TO,Maximizer,2025-05-04T00:23:39+00:00,102.0,"[""Cage-1-Overhead-High""]",0.2.0
 nhrl_may25_12lb/W-13,nhrl_may25_12lb,W-13,12,1,Maximizer,Caldera 12,JD,Maximizer,2025-05-04T01:26:49+00:00,181.0,"[""Cage-1-Overhead-High""]",0.2.0
 nhrl_may25_12lb/W-14,nhrl_may25_12lb,W-14,12,1,Ugee,Maximizer,JD,Ugee,2025-05-04T02:02:31+00:00,181.0,[],0.2.0
@@ -284,9 +308,45 @@ nhrl_feb26_12lb/W-5,nhrl_feb26_12lb,W-5,12,1,Caldera 12,That's a lot of TPU,KO,C
 nhrl_feb26_30lb/W-6,nhrl_feb26_30lb,W-6,30,1,KaZaA Lite,Gored,TO,KaZaA Lite,2026-02-08T02:33:20+00:00,138.0,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_feb26_3lb/W-62,nhrl_feb26_3lb,W-62,3,2,The Wall PT2,Colossus,JD,The Wall PT2,2026-02-08T02:43:52+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_feb26_12lb/W-6,nhrl_feb26_12lb,W-6,12,1,Buzzzz-Kill,Caldera 12,TO,Buzzzz-Kill,2026-02-08T03:02:19+00:00,39.0,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_mar26_3lb_/EX-fb52888ba9524500,nhrl_mar26_3lb_,EX-fb52888ba9524500,3,2,The Wall PT2,Tasty As Hell,KO,The Wall PT2,2026-03-07T15:02:50+00:00,162.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-da6f90b2df6347a7,nhrl_mar26_3lb_,EX-da6f90b2df6347a7,3,2,Grond,BRZRKR,JD,Grond,2026-03-07T15:09:02+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-efd75483332e46f7,nhrl_mar26_3lb_,EX-efd75483332e46f7,3,2,Bee-Roll,Frank,KO,Bee-Roll,2026-03-07T15:18:20+00:00,61.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-e45a29c360904845,nhrl_mar26_3lb_,EX-e45a29c360904845,3,2,Chainsaw Kitty,Stormsurge,TO,Chainsaw Kitty,2026-03-07T15:28:58+00:00,59.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-9a93e69007ad4284,nhrl_mar26_3lb_,EX-9a93e69007ad4284,3,2,Project LiftOff-3,Hydrox,TO,Project LiftOff-3,2026-03-07T15:35:51+00:00,76.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-13833fcbdb5d441c,nhrl_mar26_3lb_,EX-13833fcbdb5d441c,3,2,Blink,T_T,TO,Blink,2026-03-07T15:41:13+00:00,57.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-dc296c73b0c14654,nhrl_mar26_3lb_,EX-dc296c73b0c14654,3,2,Actual Size,Torcher,KO,Actual Size,2026-03-07T15:48:18+00:00,44.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-01b65f7a3d764337,nhrl_mar26_3lb_,EX-01b65f7a3d764337,3,2,IMPAKT,Claude,TO,IMPAKT,2026-03-07T15:52:36+00:00,36.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-65c3ae0f954742ce,nhrl_mar26_3lb_,EX-65c3ae0f954742ce,3,2,Titanium Hwhite,Double Take,TO,Titanium Hwhite,2026-03-07T15:58:39+00:00,35.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-aa7ac54180f24544,nhrl_mar26_3lb_,EX-aa7ac54180f24544,3,2,TurboFIEND,TSFOF,JD,TurboFIEND,2026-03-07T16:03:31+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-2a380963a0a84c85,nhrl_mar26_3lb_,EX-2a380963a0a84c85,3,2,Downplay,Frank,KO,Downplay,2026-03-07T16:58:21+00:00,74.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-72b7417773014e52,nhrl_mar26_3lb_,EX-72b7417773014e52,3,2,Chainsaw Kitty,King Snake,TO,Chainsaw Kitty,2026-03-07T17:03:28+00:00,25.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-d5095e5a6065423f,nhrl_mar26_3lb_,EX-d5095e5a6065423f,3,2,IMPAKT,Polish Hammer,TO,IMPAKT,2026-03-07T17:09:18+00:00,129.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-17277e85aace4e2d,nhrl_mar26_3lb_,EX-17277e85aace4e2d,3,2,Sea Dragon's Roar,Titanium Hwhite,JD,Titanium Hwhite,2026-03-07T17:28:23+00:00,262.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-04268fcbc7994db0,nhrl_mar26_3lb_,EX-04268fcbc7994db0,3,2,Pipeline Punch,Fragment X,KO,Fragment X,2026-03-07T18:32:19+00:00,154.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-3e55cc4150374cf8,nhrl_mar26_3lb_,EX-3e55cc4150374cf8,3,2,TurboFIEND,Gambit,TO,TurboFIEND,2026-03-07T18:39:28+00:00,96.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-fb713588aa094cad,nhrl_mar26_3lb_,EX-fb713588aa094cad,3,2,The Wall PT2,Singularity,KO,The Wall PT2,2026-03-07T19:26:28+00:00,91.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-7ba940608393452f,nhrl_mar26_3lb_,EX-7ba940608393452f,3,2,Captain Jackpot,RX7,KO,RX7,2026-03-07T19:36:01+00:00,93.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-8842e162e51f4684,nhrl_mar26_3lb_,EX-8842e162e51f4684,3,2,Pipeline Punch,Midnight Chill,KO,Pipeline Punch,2026-03-07T19:42:23+00:00,177.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-3f999fafb8554c8c,nhrl_mar26_3lb_,EX-3f999fafb8554c8c,3,2,Dead weight,Downplay,JD,Dead weight,2026-03-07T19:50:10+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_mar26_3lb_/EX-5b75e65429474e44,nhrl_mar26_3lb_,EX-5b75e65429474e44,3,2,Grim Ripper,CHEDD-R,JD,CHEDD-R,2026-03-07T19:58:29+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/EX-7dc118e3573d4c4e,nhrl_mar26_3lb_,EX-7dc118e3573d4c4e,3,2,Sea Dragon's Roar,Cole,KO,Cole,2026-03-07T20:09:34+00:00,169.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_mar26_3lb_/W-17,nhrl_mar26_3lb_,W-17,3,2,Division V4,Finished Robot,KO,Division V4,2026-03-07T20:50:24+00:00,100.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-13,nhrl_mar26_3lb_,W-13,3,2,Updraft,Cole,TO,Cole,2026-03-07T20:59:19+00:00,78.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_mar26_3lb_/W-29,nhrl_mar26_3lb_,W-29,3,2,Juxtaposition,Wheelie Big Dealie,JD,Juxtaposition,2026-03-07T21:06:05+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-35,nhrl_mar26_3lb_,W-35,3,2,Titanium Hwhite,Red Herring,KO,Titanium Hwhite,2026-03-07T21:39:15+00:00,166.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-39,nhrl_mar26_3lb_,W-39,3,2,Lunatic,The Wall PT2,KO,Lunatic,2026-03-07T21:45:56+00:00,92.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-47,nhrl_mar26_3lb_,W-47,3,2,TurboFIEND,King Snake,JD,King Snake,2026-03-07T21:53:02+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-40,nhrl_mar26_3lb_,W-40,3,2,Chainsaw Kitty,Division V4,TO,Chainsaw Kitty,2026-03-07T22:00:21+00:00,121.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-44,nhrl_mar26_3lb_,W-44,3,2,IMPAKT,Dead weight,JD,Dead weight,2026-03-07T22:07:40+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-51,nhrl_mar26_3lb_,W-51,3,2,Anubis,Lunatic,JD,Lunatic,2026-03-07T22:20:23+00:00,181.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-49,nhrl_mar26_3lb_,W-49,3,2,Showtime!,Titanium Hwhite,JD,Showtime!,2026-03-07T22:26:42+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-52,nhrl_mar26_3lb_,W-52,3,2,Chainsaw Kitty,Project LiftOff-3,JD,Chainsaw Kitty,2026-03-07T22:34:07+00:00,181.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-56,nhrl_mar26_3lb_,W-56,3,2,power on,Showtime!,KO,Showtime!,2026-03-08T00:39:51+00:00,171.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-57,nhrl_mar26_3lb_,W-57,3,2,usawgi,Lunatic,JD,Lunatic,2026-03-08T00:45:49+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-58,nhrl_mar26_3lb_,W-58,3,2,Chainsaw Kitty,Pipeline Punch,JD,Chainsaw Kitty,2026-03-08T00:53:57+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-59,nhrl_mar26_3lb_,W-59,3,2,Who's Earl?,Sting Operation,JD,Who's Earl?,2026-03-08T01:01:58+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-60,nhrl_mar26_3lb_,W-60,3,2,Showtime!,Lunatic,JD,Showtime!,2026-03-08T02:09:35+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_mar26_3lb_/W-61,nhrl_mar26_3lb_,W-61,3,2,Chainsaw Kitty,Who's Earl?,JD,Chainsaw Kitty,2026-03-08T02:18:50+00:00,238.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_mar26_3lb_/W-62,nhrl_mar26_3lb_,W-62,3,2,Showtime!,Chainsaw Kitty,JD,Showtime!,2026-03-08T03:01:10+00:00,180.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_apr26_3lb/EX-fc2b136a19dc4190,nhrl_apr26_3lb,EX-fc2b136a19dc4190,3,2,Showtime!,Revolver,KO,Showtime!,2026-04-04T14:03:29+00:00,61.0,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_apr26_30lb/EX-0c8d62cdc89b4330,nhrl_apr26_30lb,EX-0c8d62cdc89b4330,30,1,Pepperoni,Hot Honey,TO,Hot Honey,2026-04-04T15:10:20+00:00,34.0,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
@@ -434,16 +494,26 @@ nhrl_may26pro_12lb/W-5,nhrl_may26pro_12lb,W-5,12,1,Buzzzz-Kill,Infrared,JD,Infra
 nhrl_may26pro_30lb/W-6,nhrl_may26pro_30lb,W-6,30,1,MegatRON,KaZaA Lite,JD,KaZaA Lite,2026-05-17T01:32:27+00:00,180.0,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_may26pro_12lb/W-6,nhrl_may26pro_12lb,W-6,12,1,Robo-Cat,Infrared,JD,Robo-Cat,2026-05-17T02:05:22+00:00,180.0,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-67f160b9063840ba,nhrl_jun26_3lb,EX-67f160b9063840ba,3,6,Snuggle Muffins,Blacksite Specimen,JD,Snuggle Muffins,2026-06-06T13:58:57+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-12dd1387fd7b4a10,nhrl_jun26_3lb,EX-12dd1387fd7b4a10,3,2,horridus,Unicorn Sparkle,JD,horridus,2026-06-06T14:01:49+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-f1a40980b9004e1e,nhrl_jun26_3lb,EX-f1a40980b9004e1e,3,5,Radix,GOOP,TO,GOOP,2026-06-06T14:02:59+00:00,66.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-de469e616c1a442b,nhrl_jun26_3lb,EX-de469e616c1a442b,3,6,Bad Luck V,RoadRage,TO,Bad Luck V,2026-06-06T14:06:18+00:00,39.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-68905c9e0bf24f03,nhrl_jun26_3lb,EX-68905c9e0bf24f03,3,2,IMPAKT,Toby Roan,TO,IMPAKT,2026-06-06T14:09:41+00:00,10.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-e3deb2a576c24320,nhrl_jun26_3lb,EX-e3deb2a576c24320,3,6,Cicero,PlumBop,KO,Cicero,2026-06-06T14:10:36+00:00,39.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-3ff84ad904304e07,nhrl_jun26_3lb,EX-3ff84ad904304e07,3,2,Termination Shock,BeeDrill,TO,Termination Shock,2026-06-06T14:14:47+00:00,117.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-40d9e6fc01a24707,nhrl_jun26_3lb,EX-40d9e6fc01a24707,3,6,HoneyBadger,Dollar Tree,JD,HoneyBadger,2026-06-06T14:18:44+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-28fbb96d7d5b4c9c,nhrl_jun26_3lb,EX-28fbb96d7d5b4c9c,3,2,Iceblade,Quinquereme,KO,Quinquereme,2026-06-06T14:21:02+00:00,86.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/EX-928c535608214209,nhrl_jun26_3lb,EX-928c535608214209,3,2,Actual Size,Galumph,KO,Actual Size,2026-06-06T14:26:56+00:00,66.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-c367bd76e2cd4715,nhrl_jun26_3lb,EX-c367bd76e2cd4715,3,6,TurboFIEND,Kakarot,TO,TurboFIEND,2026-06-06T14:27:19+00:00,66.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-9f73679609ff4fac,nhrl_jun26_3lb,EX-9f73679609ff4fac,3,2,Cookie Crumbler,Hubris,TO,Hubris,2026-06-06T14:32:03+00:00,22.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-4b3a5458d8394ad5,nhrl_jun26_3lb,EX-4b3a5458d8394ad5,3,6,Zom-Bee,Glitchi,TO,Glitchi,2026-06-06T14:33:56+00:00,115.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-00e15779dac34476,nhrl_jun26_3lb,EX-00e15779dac34476,3,2,0-0,Gummy Shark,JD,0-0,2026-06-06T14:37:14+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-3f893eb037c048c9,nhrl_jun26_3lb,EX-3f893eb037c048c9,3,6,Anomalv,The Trundler,KO,Anomalv,2026-06-06T14:40:40+00:00,65.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-84346ca3b68c4fa8,nhrl_jun26_3lb,EX-84346ca3b68c4fa8,3,6,Mark,Sky Finally,TO,Mark,2026-06-06T14:45:35+00:00,38.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-7daf321f44bf40f2,nhrl_jun26_3lb,EX-7daf321f44bf40f2,3,2,Caldera,Lightly Toasted,TO,Caldera,2026-06-06T14:45:54+00:00,269.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-a4e22adb8df845c9,nhrl_jun26_3lb,EX-a4e22adb8df845c9,3,5,Swarm,Opportunity,JD,Opportunity,2026-06-06T14:51:36+00:00,180.0,"[""Cage-5-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/EX-96e47e16f3fa4399,nhrl_jun26_3lb,EX-96e47e16f3fa4399,3,2,BRZRKR,Warp,JD,BRZRKR,2026-06-06T14:55:11+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-809edd4d8e5e4407,nhrl_jun26_3lb,EX-809edd4d8e5e4407,3,6,Popper X,Tekilla,TO,Popper X,2026-06-06T14:56:49+00:00,34.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-0340c12864714c5c,nhrl_jun26_3lb,EX-0340c12864714c5c,3,2,Mothership,Uch Funt,JD,Mothership,2026-06-06T15:03:53+00:00,181.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-bb9a5077ead34331,nhrl_jun26_3lb,EX-bb9a5077ead34331,3,6,Sea Dragon's Roar,ABA,KO,ABA,2026-06-06T15:07:31+00:00,164.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-d6756d50fded4c7d,nhrl_jun26_3lb,EX-d6756d50fded4c7d,3,5,Rough Cut,No Quarter,KO,Rough Cut,2026-06-06T15:12:44+00:00,173.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-5ef0e9e6bac345b3,nhrl_jun26_3lb,EX-5ef0e9e6bac345b3,3,6,Sad Octopus,Wolf,TO,Sad Octopus,2026-06-06T15:15:48+00:00,14.0,"[""Cage-6-Overhead-High""]",0.1.0
@@ -457,32 +527,58 @@ nhrl_jun26_3lb/EX-b59ebf0f49224958,nhrl_jun26_3lb,EX-b59ebf0f49224958,3,6,TBD To
 nhrl_jun26_3lb/EX-44dd8be5c3d14c95,nhrl_jun26_3lb,EX-44dd8be5c3d14c95,3,6,Galumph,Cookie Crumbler,KO,Cookie Crumbler,2026-06-06T16:16:46+00:00,77.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-7fa344f1189d4208,nhrl_jun26_3lb,EX-7fa344f1189d4208,3,5,Anomalv,Roblot,TO,Anomalv,2026-06-06T16:19:45+00:00,47.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-dde92a8bc1b247d5,nhrl_jun26_3lb,EX-dde92a8bc1b247d5,3,6,Kakarot,Zom-Bee,JD,Zom-Bee,2026-06-06T16:21:53+00:00,181.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-8d5ee31a42094878,nhrl_jun26_3lb,EX-8d5ee31a42094878,3,2,Toby Roan,Unicorn Sparkle,KO,Unicorn Sparkle,2026-06-06T16:27:05+00:00,171.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-55a0c9ee20be43f1,nhrl_jun26_3lb,EX-55a0c9ee20be43f1,3,6,The Trundler,Blue Exorcist,JD,The Trundler,2026-06-06T16:29:04+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-a05a78416d5843bb,nhrl_jun26_3lb,EX-a05a78416d5843bb,3,2,Actual Size,Hubris,TO,Hubris,2026-06-06T16:33:40+00:00,103.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-181fc83ea36d417c,nhrl_jun26_3lb,EX-181fc83ea36d417c,3,6,Iceblade,Pretty In Pink,TO,Pretty In Pink,2026-06-06T16:36:31+00:00,50.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-9588cf557aaf41df,nhrl_jun26_3lb,EX-9588cf557aaf41df,3,6,Tekilla,Johnathan,TO,Tekilla,2026-06-06T16:59:27+00:00,70.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-f3ae051a660f4fc0,nhrl_jun26_3lb,EX-f3ae051a660f4fc0,3,6,Sea Dragon's Roar,Killer Croc,JD,Sea Dragon's Roar,2026-06-06T17:04:55+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-ada6a06abd114a6a,nhrl_jun26_3lb,EX-ada6a06abd114a6a,3,6,Wolf,Funky Nugget,TO,Funky Nugget,2026-06-06T17:12:23+00:00,111.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-9c22b38fb86640ca,nhrl_jun26_3lb,EX-9c22b38fb86640ca,3,2,Wormhole,0-0,TO,Wormhole,2026-06-06T17:16:45+00:00,77.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-3877bbcfa80d4df0,nhrl_jun26_3lb,EX-3877bbcfa80d4df0,3,6,Swarm,Uch Funt,KO,Swarm,2026-06-06T17:17:36+00:00,108.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-8b686c3e0f764f39,nhrl_jun26_3lb,EX-8b686c3e0f764f39,3,2,Anubis,Gummy Shark,TO,Gummy Shark,2026-06-06T17:23:29+00:00,96.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-fcd1583ecc3e4c2e,nhrl_jun26_3lb,EX-fcd1583ecc3e4c2e,3,6,Buzz Fightyear (2),RoadRage,TO,Buzz Fightyear (2),2026-06-06T17:24:09+00:00,4.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-8163360bdcc9451f,nhrl_jun26_3lb,EX-8163360bdcc9451f,3,5,Reactor,Rough Cut,KO,Reactor,2026-06-06T17:24:48+00:00,65.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-ef8b5019816743f7,nhrl_jun26_3lb,EX-ef8b5019816743f7,3,6,Fe Fan,Kerf,TO,Kerf,2026-06-06T17:28:08+00:00,28.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-3c9f449e21e746bf,nhrl_jun26_3lb,EX-3c9f449e21e746bf,3,6,Glitchi,Cookie Crumbler,TO,Cookie Crumbler,2026-06-06T18:06:21+00:00,35.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-b5b84aa2af6248c0,nhrl_jun26_3lb,EX-b5b84aa2af6248c0,3,6,Opportunity,Sky Finally,TO,Sky Finally,2026-06-06T18:09:09+00:00,18.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-0386cd14307d4e4b,nhrl_jun26_3lb,EX-0386cd14307d4e4b,3,2,GOOP,Unicorn Sparkle,JD,Unicorn Sparkle,2026-06-06T18:11:41+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-d8d5759a6d5e47b7,nhrl_jun26_3lb,EX-d8d5759a6d5e47b7,3,2,horridus,Radix,JD,Radix,2026-06-06T18:18:28+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-79cefdf1907a43dc,nhrl_jun26_3lb,EX-79cefdf1907a43dc,3,6,Roblot,Gummy Shark,KO,Gummy Shark,2026-06-06T18:23:15+00:00,176.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-e766401030a9489d,nhrl_jun26_3lb,EX-e766401030a9489d,3,2,RedD3mon,Stress Concentration,JD,Stress Concentration,2026-06-06T18:26:41+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-001c8c2fdd5e4229,nhrl_jun26_3lb,EX-001c8c2fdd5e4229,3,6,Maxident,Warp,TO,Warp,2026-06-06T18:29:52+00:00,54.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/EX-2056f3d993af4a45,nhrl_jun26_3lb,EX-2056f3d993af4a45,3,2,Actual Size,Zom-Bee,TO,Actual Size,2026-06-06T18:33:06+00:00,145.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/EX-4d0a663465884d26,nhrl_jun26_3lb,EX-4d0a663465884d26,3,6,Mark,Swarm,JD,Mark,2026-06-06T18:34:06+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/EX-deec6920a5a546e6,nhrl_jun26_3lb,EX-deec6920a5a546e6,3,2,Rough Cut,Sea Dragon's Roar,JD,Sea Dragon's Roar,2026-06-06T18:39:30+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/EX-2ca76de854564dab,nhrl_jun26_3lb,EX-2ca76de854564dab,3,2,Red Pearl,power on,TO,power on,2026-06-06T18:46:37+00:00,32.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-21,nhrl_jun26_3lb,W-21,3,2,Unicorn Sparkle,PlumBop,JD,PlumBop,2026-06-06T19:18:01+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-5,nhrl_jun26_3lb,W-5,3,6,Short Fuse,Mark,JD,Short Fuse,2026-06-06T19:23:50+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/W-25,nhrl_jun26_3lb,W-25,3,2,Warp,Radix,TO,Warp,2026-06-06T19:24:57+00:00,12.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-17,nhrl_jun26_3lb,W-17,3,2,Tekilla,Cookie Crumbler,KO,Cookie Crumbler,2026-06-06T19:28:33+00:00,135.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-13,nhrl_jun26_3lb,W-13,3,6,power on,Captain Chaos,JD,Captain Chaos,2026-06-06T19:29:23+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/W-37,nhrl_jun26_3lb,W-37,3,6,Hubris,Cicero,KO,Hubris,2026-06-06T20:03:47+00:00,127.0,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_jun26_3lb/W-33,nhrl_jun26_3lb,W-33,3,5,Snuggle Muffins,Anomalv,JD,Snuggle Muffins,2026-06-06T20:04:26+00:00,180.0,"[""Cage-5-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-43,nhrl_jun26_3lb,W-43,3,6,HoneyBadger,Gummy Shark,JD,Gummy Shark,2026-06-06T20:09:20+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/W-35,nhrl_jun26_3lb,W-35,3,2,BRZRKR,Stress Concentration,JD,BRZRKR,2026-06-06T20:11:01+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-47,nhrl_jun26_3lb,W-47,3,6,Termination Shock,Buzz Fightyear (2),TO,Termination Shock,2026-06-06T20:16:33+00:00,26.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/W-41,nhrl_jun26_3lb,W-41,3,2,Tri-Harder,Quinquereme,JD,Tri-Harder,2026-06-06T20:17:17+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-45,nhrl_jun26_3lb,W-45,3,6,ABA,Mothership,JD,ABA,2026-06-06T20:20:19+00:00,180.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/W-40,nhrl_jun26_3lb,W-40,3,2,Caldera,Cookie Crumbler,JD,Caldera,2026-06-06T20:24:10+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-38,nhrl_jun26_3lb,W-38,3,6,IMPAKT,Captain Chaos,TO,Captain Chaos,2026-06-06T20:26:31+00:00,124.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/W-34,nhrl_jun26_3lb,W-34,3,2,TurboFIEND,Short Fuse,TO,TurboFIEND,2026-06-06T20:32:07+00:00,24.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-32,nhrl_jun26_3lb,W-32,3,2,Sir Slicey,Sea Dragon's Roar,KO,Sir Slicey,2026-06-06T20:38:02+00:00,135.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-46,nhrl_jun26_3lb,W-46,3,2,Sad Octopus,0-0,TO,Sad Octopus,2026-06-06T20:44:21+00:00,25.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-49,nhrl_jun26_3lb,W-49,3,2,TurboFIEND,BRZRKR,JD,TurboFIEND,2026-06-06T21:19:22+00:00,181.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_jun26_3lb/W-55,nhrl_jun26_3lb,W-55,3,6,Sad Octopus,Termination Shock,TO,Termination Shock,2026-06-06T21:23:22+00:00,122.0,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_jun26_3lb/W-52,nhrl_jun26_3lb,W-52,3,2,Caldera,Tri-Harder,JD,Caldera,2026-06-06T21:26:00+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-48,nhrl_jun26_3lb,W-48,3,2,Sir Slicey,Snuggle Muffins,JD,Snuggle Muffins,2026-06-06T21:32:05+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-51,nhrl_jun26_3lb,W-51,3,2,Captain Chaos,Popper X,JD,Popper X,2026-06-06T21:38:59+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-56,nhrl_jun26_3lb,W-56,3,2,Snuggle Muffins,TurboFIEND,JD,TurboFIEND,2026-06-07T00:09:51+00:00,180.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-57,nhrl_jun26_3lb,W-57,3,2,Hubris,Popper X,KO,Popper X,2026-06-07T00:19:02+00:00,29.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-59,nhrl_jun26_3lb,W-59,3,2,Sting Operation,Termination Shock,TO,Termination Shock,2026-06-07T00:32:05+00:00,144.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-60,nhrl_jun26_3lb,W-60,3,2,TurboFIEND,Popper X,KO,TurboFIEND,2026-06-07T01:33:19+00:00,179.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-61,nhrl_jun26_3lb,W-61,3,2,Gummy Shark,Termination Shock,KO,Termination Shock,2026-06-07T01:45:21+00:00,215.0,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_jun26_3lb/W-62,nhrl_jun26_3lb,W-62,3,2,TurboFIEND,Termination Shock,KO,Termination Shock,2026-06-07T02:31:19+00:00,128.0,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_sep26pro_3lb/EX-f52ef6b2d90c4d37,nhrl_sep26pro_3lb,EX-f52ef6b2d90c4d37,3,7,Gummy Shark,Dutch Oven,TO,Gummy Shark,2026-09-12T14:58:42+00:00,60.0,[],0.1.0
 nhrl_sep26pro_30lb/EX-2194115cc00442d4,nhrl_sep26pro_30lb,EX-2194115cc00442d4,30,8,Anxietii,Sunray,TO,Sunray,2026-09-12T15:53:43+00:00,67.0,"[""Cage-8-Overhead-High""]",0.2.0
 nhrl_sep26pro_12lb/EX-5504c00338cb45f0,nhrl_sep26pro_12lb,EX-5504c00338cb45f0,12,8,Maximizer,Rindstorm,JD,Maximizer,2026-09-12T19:04:56+00:00,110.0,[],0.2.0
@@ -491,31 +587,41 @@ nhrl_sep26pro_12lb/EX-c826f78678204f84,nhrl_sep26pro_12lb,EX-c826f78678204f84,12
 nhrl_sep26pro_12lb/W-0,nhrl_sep26pro_12lb,W-0,12,8,Ugee,Maximizer,KO,Ugee,2026-09-13T00:09:12+00:00,148.0,[],0.2.0
 nhrl_oct26_3lb/EX-bae44c7f0dbf4da8,nhrl_oct26_3lb,EX-bae44c7f0dbf4da8,3,6,Redshift,Crabulon,TO,Redshift,2026-10-03T13:58:44.050000+00:00,14.95,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-58eab5dae1c14599,nhrl_oct26_3lb,EX-58eab5dae1c14599,3,5,A Platypus?,Mostly Harmless,JD,A Platypus?,2026-10-03T13:59:56.670000+00:00,180.33,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-c1bdb74a257b4bbe,nhrl_oct26_3lb,EX-c1bdb74a257b4bbe,3,2,Pinevictus,Bergentrückung,TO,Pinevictus,2026-10-03T14:03:26.640000+00:00,37.36,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-58b363bfe9354a7f,nhrl_oct26_3lb,EX-58b363bfe9354a7f,3,6,Púca,fang,TO,Púca,2026-10-03T14:05:29.130000+00:00,68.87,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-9d0e921f0ca742a2,nhrl_oct26_3lb,EX-9d0e921f0ca742a2,3,5,Gremlin,Let's Go BOOM,JD,Let's Go BOOM,2026-10-03T14:06:53.410000+00:00,180.59,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-793ea0680b96446c,nhrl_oct26_3lb,EX-793ea0680b96446c,3,2,Chainsaw Kitty,Plot Twist,TO,Chainsaw Kitty,2026-10-03T14:07:42.690000+00:00,68.31,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-0b6c5d5ff5504302,nhrl_oct26_3lb,EX-0b6c5d5ff5504302,3,6,Cyli,BeeDrill,JD,BeeDrill,2026-10-03T14:12:43.130000+00:00,180.87,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-5b452c018ae2445c,nhrl_oct26_3lb,EX-5b452c018ae2445c,3,2,Underdawg,Painwin,JD,Painwin,2026-10-03T14:12:56.680000+00:00,180.32,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-b8b9f3ca4b9543b2,nhrl_oct26_3lb,EX-b8b9f3ca4b9543b2,3,5,Floodgate,Nightfall,TO,Floodgate,2026-10-03T14:14:42.730000+00:00,63.27,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-c7e3b37501d7423d,nhrl_oct26_3lb,EX-c7e3b37501d7423d,3,2,Caldera,MKII,JD,Caldera,2026-10-03T14:20:06.510000+00:00,180.49,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-fa25f38b9aae4254,nhrl_oct26_3lb,EX-fa25f38b9aae4254,3,5,Blindside,Larry 3,TO,Blindside,2026-10-03T14:20:57.460000+00:00,17.54,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-f4c4b9f7cd484f8c,nhrl_oct26_3lb,EX-f4c4b9f7cd484f8c,3,6,Opportunity,A Kind Word & a Two-by-Four,JD,Opportunity,2026-10-03T14:21:37.330000+00:00,180.67,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-308fb991acd54d51,nhrl_oct26_3lb,EX-308fb991acd54d51,3,5,Blunder,Bigturong,JD,Blunder,2026-10-03T14:26:24.910000+00:00,240.09,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-ee62506ff4494450,nhrl_oct26_3lb,EX-ee62506ff4494450,3,2,Sting Operation,Astronomiii,JD,Sting Operation,2026-10-03T14:27:15.830000+00:00,194.17,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-71261d86b4c64435,nhrl_oct26_3lb,EX-71261d86b4c64435,3,6,Above Average,Humboldt,KO,Above Average,2026-10-03T14:28:35.940000+00:00,108.06,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-889d23b4556f4460,nhrl_oct26_3lb,EX-889d23b4556f4460,3,6,Outrider,Art Chaos,JD,Art Chaos,2026-10-03T14:33:55.720000+00:00,180.28,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-72fb3522679c4145,nhrl_oct26_3lb,EX-72fb3522679c4145,3,5,Dreamline,Burning money,JD,Dreamline,2026-10-03T14:35:10.740000+00:00,180.26,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-56e203f24d76424a,nhrl_oct26_3lb,EX-56e203f24d76424a,3,2,Project Liftoff,Spoingus,JD,Project Liftoff,2026-10-03T14:36:52.460000+00:00,180.54,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-3d05eb1f8e1644af,nhrl_oct26_3lb,EX-3d05eb1f8e1644af,3,6,Stardust,The Penetrator,TO,Stardust,2026-10-03T14:40:33.760000+00:00,14.24,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-4663275c6f764757,nhrl_oct26_3lb,EX-4663275c6f764757,3,5,UNGA BUNGA,Ironhide,KO,Ironhide,2026-10-03T14:42:42.190000+00:00,168.81,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-01e1e5ad46e6464b,nhrl_oct26_3lb,EX-01e1e5ad46e6464b,3,2,Mako and Friend,THOM,TO,Mako and Friend,2026-10-03T14:44:39.780000+00:00,97.22,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-31df3312bd884329,nhrl_oct26_3lb,EX-31df3312bd884329,3,6,Valstrax,Regulus,JD,Regulus,2026-10-03T14:45:05.460000+00:00,181.54,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-db41971e087247ae,nhrl_oct26_3lb,EX-db41971e087247ae,3,5,Anubis,Digitizer,TO,Digitizer,2026-10-03T14:50:40.390000+00:00,73.61,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-5509d2a2a7554d12,nhrl_oct26_3lb,EX-5509d2a2a7554d12,3,6,Rough Cut,Flying Fox,KO,Rough Cut,2026-10-03T14:51:18.830000+00:00,138.17,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-4ef0945fd6b84407,nhrl_oct26_3lb,EX-4ef0945fd6b84407,3,2,Silent Spring,Wolfpack,TO,Silent Spring,2026-10-03T14:51:25.420000+00:00,69.58,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-ae6d11abcf8b4a52,nhrl_oct26_3lb,EX-ae6d11abcf8b4a52,3,6,Prince,Nibble Newton,KO,Prince,2026-10-03T14:56:12.430000+00:00,92.57,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-5570e3b6063e429b,nhrl_oct26_3lb,EX-5570e3b6063e429b,3,5,Drumder Child,Star Platinum,KO,Drumder Child,2026-10-03T14:56:27.010000+00:00,69.99,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-1917d0df9cd24807,nhrl_oct26_3lb,EX-1917d0df9cd24807,3,5,Buzz Fightyear (2),Ibuprofen,JD,Buzz Fightyear (2),2026-10-03T15:01:38.190000+00:00,180.81,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-dab4b1d3f9244bf4,nhrl_oct26_3lb,EX-dab4b1d3f9244bf4,3,6,Eviscerator,Sidewinder,JD,Eviscerator,2026-10-03T15:02:19.440000+00:00,180.56,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-26a3c830a0034e6b,nhrl_oct26_3lb,EX-26a3c830a0034e6b,3,2,Happy BirthSLAY!,Comfortably Drumb,TO,Happy BirthSLAY!,2026-10-03T15:04:20.680000+00:00,29.32,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_30lb/EX-1a0732af82f74ef8,nhrl_oct26_30lb,EX-1a0732af82f74ef8,30,1,Ghoul,Gray Daisy,TO,Gray Daisy,2026-10-03T15:08:24.610000+00:00,41.39,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-a55b571289bc4ca7,nhrl_oct26_3lb,EX-a55b571289bc4ca7,3,5,Till Death,Whopper,TO,Till Death,2026-10-03T15:08:43.480000+00:00,101.52,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-95335581dca44602,nhrl_oct26_3lb,EX-95335581dca44602,3,6,Chaunacops,Orbital Velocity,KO,Chaunacops,2026-10-03T15:14:05.820000+00:00,104.18,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/EX-d5039fc7054f40bf,nhrl_oct26_12lb,EX-d5039fc7054f40bf,12,1,Full Court,ANNIHILATOR,JD,ANNIHILATOR,2026-10-03T15:14:28.040000+00:00,180.96,"[""Cage-1-Ceiling-High""]",0.1.0
+nhrl_oct26_3lb/EX-c1dab440b72140c4,nhrl_oct26_3lb,EX-c1dab440b72140c4,3,2,Jackalope,Dog,TO,Jackalope,2026-10-03T15:18:50.080000+00:00,45.92,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-2ed49321f05641ff,nhrl_oct26_3lb,EX-2ed49321f05641ff,3,5,Equinox,brat,TO,Equinox,2026-10-03T15:18:59.680000+00:00,135.32,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-e6a528108f2f4cf1,nhrl_oct26_3lb,EX-e6a528108f2f4cf1,3,2,Pretty In Pink,Mulsanne,JD,Pretty In Pink,2026-10-03T15:22:55.570000+00:00,180.43,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_12lb/EX-2372b10ecbe44701,nhrl_oct26_12lb,EX-2372b10ecbe44701,12,1,Xenomorph,null,KO,Xenomorph,2026-10-03T15:27:38.560000+00:00,30.44,"[""Cage-1-Ceiling-High""]",0.1.0
 nhrl_oct26_3lb/EX-50f17551d2704f9e,nhrl_oct26_3lb,EX-50f17551d2704f9e,3,5,Redshift,Bee-Roll,JD,Redshift,2026-10-03T15:30:49.490000+00:00,180.51,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/EX-39c8d19be6a84bb1,nhrl_oct26_12lb,EX-39c8d19be6a84bb1,12,1,Supernova,Stag 12,TO,Supernova,2026-10-03T15:32:51.430000+00:00,63.57,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
@@ -528,12 +634,15 @@ nhrl_oct26_3lb/EX-ae1f175af9dd4095,nhrl_oct26_3lb,EX-ae1f175af9dd4095,3,5,Floodg
 nhrl_oct26_3lb/EX-d862f74b20d34395,nhrl_oct26_3lb,EX-d862f74b20d34395,3,6,fang,Gremlin,KO,fang,2026-10-03T15:51:49.690000+00:00,151.31,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/EX-14dc5e8db62640a8,nhrl_oct26_12lb,EX-14dc5e8db62640a8,12,1,Son of Kram,WEATHER REPORT,JD,Son of Kram,2026-10-03T15:54:42.010000+00:00,180.99,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-cf665b19e3ac4155,nhrl_oct26_3lb,EX-cf665b19e3ac4155,3,6,Bergentrückung,Underdawg,KO,Bergentrückung,2026-10-03T16:00:04.820000+00:00,149.18,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-05c6518f1f50477a,nhrl_oct26_3lb,EX-05c6518f1f50477a,3,2,Pinevictus,Painwin,JD,Pinevictus,2026-10-03T16:02:22.620000+00:00,180.38,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-a5c3a6384bb8425b,nhrl_oct26_3lb,EX-a5c3a6384bb8425b,3,5,Púca,Let's Go BOOM,KO,Púca,2026-10-03T16:02:59.210000+00:00,79.79,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-2ce17fa3606b4d6e,nhrl_oct26_3lb,EX-2ce17fa3606b4d6e,3,5,Blindside,Above Average,TO,Above Average,2026-10-03T16:06:34.510000+00:00,10.49,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-0aa3fd93770c44c2,nhrl_oct26_3lb,EX-0aa3fd93770c44c2,3,6,Larry 3,Humboldt,TO,Humboldt,2026-10-03T16:08:22.200000+00:00,7.8,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-10637d5816634819,nhrl_oct26_3lb,EX-10637d5816634819,3,5,Sting Operation,Opportunity,KO,Opportunity,2026-10-03T16:09:56.920000+00:00,151.08,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-047df923f6a947a0,nhrl_oct26_3lb,EX-047df923f6a947a0,3,2,Caldera,BeeDrill,TO,Caldera,2026-10-03T16:11:39.170000+00:00,159.83,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-bf6f2d6d8d9a4054,nhrl_oct26_3lb,EX-bf6f2d6d8d9a4054,3,6,MKII,Cyli,KO,MKII,2026-10-03T16:16:10.370000+00:00,70.63,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-d076e1a3f06c45c1,nhrl_oct26_3lb,EX-d076e1a3f06c45c1,3,5,Ironhide,Stardust,TO,Stardust,2026-10-03T16:16:23.030000+00:00,45.97,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-93e7c07b0cbd420e,nhrl_oct26_3lb,EX-93e7c07b0cbd420e,3,2,Blunder,Momentary Lapse,JD,Momentary Lapse,2026-10-03T16:19:25.530000+00:00,181.47,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-2a33bbd7df974360,nhrl_oct26_3lb,EX-2a33bbd7df974360,3,6,Bigturong,Peryl,TO,Peryl,2026-10-03T16:22:15.420000+00:00,12.58,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-cbcabbbc149c4e64,nhrl_oct26_3lb,EX-cbcabbbc149c4e64,3,5,Mako and Friend,Art Chaos,JD,Mako and Friend,2026-10-03T16:24:00.690000+00:00,180.31,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/EX-4543ee65908d42fa,nhrl_oct26_30lb,EX-4543ee65908d42fa,30,1,KaZaA Lite,BeeForce,JD,KaZaA Lite,2026-10-03T16:24:15.740000+00:00,180.26,"[""Cage-1-Ceiling-High""]",0.1.0
@@ -559,13 +668,17 @@ nhrl_oct26_3lb/EX-003c1c6cbb3144a3,nhrl_oct26_3lb,EX-003c1c6cbb3144a3,3,6,Wolfpa
 nhrl_oct26_12lb/EX-4e53146827204b84,nhrl_oct26_12lb,EX-4e53146827204b84,12,1,Minun and Plusle,GOOD NEWS,TO,Minun and Plusle,2026-10-03T17:20:37.100000+00:00,79.9,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-942bfc4e4be1464b,nhrl_oct26_3lb,EX-942bfc4e4be1464b,3,5,Equinox,Chaunacops,TO,Chaunacops,2026-10-03T17:22:49.980000+00:00,117.02,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/EX-95d6342ef4f847e3,nhrl_oct26_12lb,EX-95d6342ef4f847e3,12,1,Caldera 12,FTP,TO,Caldera 12,2026-10-03T17:26:40.900000+00:00,15.1,"[""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-e94bd48e77794674,nhrl_oct26_3lb,EX-e94bd48e77794674,3,2,Test,Fight,TO,Test,2026-10-03T17:27:09.490000+00:00,64.51,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-e79049b21ae6418d,nhrl_oct26_3lb,EX-e79049b21ae6418d,3,6,Dog,Offset,KO,Dog,2026-10-03T17:29:18.040000+00:00,97.96,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/EX-d856aabf3ebc4e2d,nhrl_oct26_12lb,EX-d856aabf3ebc4e2d,12,1,Robo-Cat,Adamant Barrage,TO,Adamant Barrage,2026-10-03T17:31:34.260000+00:00,15.74,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-4d40edfe389a4e98,nhrl_oct26_3lb,EX-4d40edfe389a4e98,3,6,brat,Orbital Velocity,TO,brat,2026-10-03T17:35:38.430000+00:00,19.57,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-7de4e42cbadd4507,nhrl_oct26_3lb,EX-7de4e42cbadd4507,3,6,Sidewinder,Mulsanne,KO,Sidewinder,2026-10-03T17:39:24.570000+00:00,58.43,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/EX-320052d87cb24ff7,nhrl_oct26_30lb,EX-320052d87cb24ff7,30,1,Beetle Swarm,Ghoul,TO,Beetle Swarm,2026-10-03T18:06:24.870000+00:00,82.13,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-e4a8e314d4df4a60,nhrl_oct26_3lb,EX-e4a8e314d4df4a60,3,2,Painwin,Gremlin,JD,Gremlin,2026-10-03T18:15:58.320000+00:00,180.68,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-691aff1890614a36,nhrl_oct26_3lb,EX-691aff1890614a36,3,2,Bee-Roll,Plot Twist,JD,Plot Twist,2026-10-03T18:22:51.060000+00:00,180.94,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-58850d01bab54fe8,nhrl_oct26_3lb,EX-58850d01bab54fe8,3,5,Atilla,MKII,JD,Atilla,2026-10-03T18:28:37.110000+00:00,195.89,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/EX-03f0332e7766413e,nhrl_oct26_3lb,EX-03f0332e7766413e,3,2,Art Chaos,UNGA BUNGA,JD,UNGA BUNGA,2026-10-03T18:29:35.400000+00:00,180.6,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_oct26_3lb/EX-6b38ae3194b2429e,nhrl_oct26_3lb,EX-6b38ae3194b2429e,3,2,Sting Operation,Humboldt,TO,Sting Operation,2026-10-03T18:37:14.670000+00:00,103.33,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/EX-c7ddb7a0d87b49be,nhrl_oct26_3lb,EX-c7ddb7a0d87b49be,3,6,Blindside,Astronomiii,TO,Astronomiii,2026-10-03T18:39:18.460000+00:00,65.54,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-d12fd8f1a61f4ed5,nhrl_oct26_3lb,EX-d12fd8f1a61f4ed5,3,6,Blunder,Spoingus,TO,Spoingus,2026-10-03T18:44:35.650000+00:00,2.35,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/EX-937e1ed20fea4359,nhrl_oct26_3lb,EX-937e1ed20fea4359,3,5,Ironhide,THOM,JD,THOM,2026-10-03T18:46:57.140000+00:00,180.86,"[""Cage-5-Overhead-High""]",0.1.0
@@ -584,11 +697,15 @@ nhrl_oct26_30lb/W-1,nhrl_oct26_30lb,W-1,30,1,Phenomenon,Meowtybrain,KO,Phenomeno
 nhrl_oct26_3lb/EX-fa2245cfbaeb4584,nhrl_oct26_3lb,EX-fa2245cfbaeb4584,3,5,Jackalope,brat,JD,brat,2026-10-03T19:22:15.560000+00:00,180.44,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-7,nhrl_oct26_30lb,W-7,30,1,Spartan 30,BeeForce,TO,Spartan 30,2026-10-03T19:40:19.980000+00:00,30.02,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-5,nhrl_oct26_3lb,W-5,3,6,THOM,Gremlin,JD,THOM,2026-10-03T19:46:28.900000+00:00,180.1,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-25,nhrl_oct26_3lb,W-25,3,2,Equinox,Blunder,JD,Equinox,2026-10-03T19:50:15.710000+00:00,180.29,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-29,nhrl_oct26_3lb,W-29,3,6,Valstrax,A Platypus?,KO,Valstrax,2026-10-03T19:53:21.140000+00:00,151.86,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-1,nhrl_oct26_3lb,W-1,3,5,Sidewinder,Buzz Fightyear (2),KO,Sidewinder,2026-10-03T19:55:25.370000+00:00,134.63,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-9,nhrl_oct26_3lb,W-9,3,2,Whopper,UNGA BUNGA,TO,UNGA BUNGA,2026-10-03T19:56:47.520000+00:00,78.48,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-39,nhrl_oct26_3lb,W-39,3,6,Chaunacops,Let's Go BOOM,TO,Chaunacops,2026-10-03T19:59:40.150000+00:00,108.85,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-13,nhrl_oct26_3lb,W-13,3,2,Prince,Sting Operation,JD,Sting Operation,2026-10-03T20:01:27.320000+00:00,180.68,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-45,nhrl_oct26_3lb,W-45,3,6,Happy BirthSLAY!,Púca,KO,Happy BirthSLAY!,2026-10-03T20:05:33.300000+00:00,176.7,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-17,nhrl_oct26_3lb,W-17,3,5,brat,Digitizer,TO,Digitizer,2026-10-03T20:06:44.700000+00:00,75.3,"[""Cage-5-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-21,nhrl_oct26_3lb,W-21,3,2,Dreamline,BeeDrill,JD,Dreamline,2026-10-03T20:08:57.810000+00:00,180.19,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-32,nhrl_oct26_3lb,W-32,3,6,Caldera,Sidewinder,KO,Sidewinder,2026-10-03T20:12:22.500000+00:00,31.5,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-37,nhrl_oct26_3lb,W-37,3,5,Rough Cut,Floodgate,KO,Floodgate,2026-10-03T20:14:19.420000+00:00,89.58,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-0,nhrl_oct26_12lb,W-0,12,1,Adamant Barrage,Xenomorph,KO,Xenomorph,2026-10-03T20:15:37.310000+00:00,36.69,"[""Cage-1-Overhead-High""]",0.1.0
@@ -597,29 +714,42 @@ nhrl_oct26_3lb/W-47,nhrl_oct26_3lb,W-47,3,5,Eviscerator,Atilla,KO,Eviscerator,20
 nhrl_oct26_3lb/W-44,nhrl_oct26_3lb,W-44,3,6,Opportunity,Equinox,TO,Equinox,2026-10-03T20:31:40.370000+00:00,49.63,"[""Cage-6-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-46,nhrl_oct26_3lb,W-46,3,5,Mako and Friend,Valstrax,JD,Mako and Friend,2026-10-03T20:32:40.870000+00:00,180.13,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-1,nhrl_oct26_12lb,W-1,12,1,Modus,Yautja,KO,Modus,2026-10-03T20:33:30.530000+00:00,147.47,"[""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-33,nhrl_oct26_3lb,W-33,3,2,Project Liftoff,Redshift,KO,Project Liftoff,2026-10-03T20:39:23.350000+00:00,100.65,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-40,nhrl_oct26_3lb,W-40,3,5,Pinevictus,Digitizer,JD,Digitizer,2026-10-03T20:40:05.990000+00:00,180.01,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-38,nhrl_oct26_3lb,W-38,3,6,Momentary Lapse,Sting Operation,KO,Momentary Lapse,2026-10-03T20:45:02.450000+00:00,325.55,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-35,nhrl_oct26_3lb,W-35,3,2,Tony Shark,Astronomiii,JD,Tony Shark,2026-10-03T20:46:13.110000+00:00,180.89,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-43,nhrl_oct26_3lb,W-43,3,2,Pipeline,Plot Twist,KO,Pipeline,2026-10-03T20:53:19.890000+00:00,251.11,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_oct26_3lb/W-36,nhrl_oct26_3lb,W-36,3,2,Chainsaw Kitty,UNGA BUNGA,TO,Chainsaw Kitty,2026-10-03T21:01:33.930000+00:00,62.07,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_oct26_3lb/W-42,nhrl_oct26_3lb,W-42,3,2,Silent Spring,Dreamline,KO,Silent Spring,2026-10-03T21:06:11.220000+00:00,87.78,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_12lb/W-3,nhrl_oct26_12lb,W-3,12,1,Caldera 12,Honey-fied,TO,Caldera 12,2026-10-03T21:11:31.100000+00:00,71.9,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-4,nhrl_oct26_12lb,W-4,12,1,skywalker,Robo-Cat,TO,skywalker,2026-10-03T21:16:50.610000+00:00,43.39,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-55,nhrl_oct26_3lb,W-55,3,5,Mako and Friend,Eviscerator,JD,Eviscerator,2026-10-03T21:21:21.080000+00:00,180.92,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_3lb/W-52,nhrl_oct26_3lb,W-52,3,6,Digitizer,Above Average,JD,Above Average,2026-10-03T21:22:44.640000+00:00,180.36,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-54,nhrl_oct26_3lb,W-54,3,2,Equinox,Happy BirthSLAY!,TO,Happy BirthSLAY!,2026-10-03T21:24:15.210000+00:00,158.79,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_12lb/W-7,nhrl_oct26_12lb,W-7,12,1,Supernova,FTP,KO,Supernova,2026-10-03T21:29:53.900000+00:00,179.1,"[""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-51,nhrl_oct26_3lb,W-51,3,2,Momentary Lapse,Chaunacops,JD,Chaunacops,2026-10-03T21:37:35.610000+00:00,180.39,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-48,nhrl_oct26_3lb,W-48,3,6,Sidewinder,Project Liftoff,JD,Sidewinder,2026-10-03T21:42:57.210000+00:00,180.79,"[""Cage-6-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-50,nhrl_oct26_3lb,W-50,3,2,Chainsaw Kitty,Floodgate,TO,Chainsaw Kitty,2026-10-03T21:45:26.790000+00:00,53.21,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_3lb/W-49,nhrl_oct26_3lb,W-49,3,5,THOM,Tony Shark,KO,THOM,2026-10-03T22:09:17.230000+00:00,39.77,"[""Cage-5-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-9,nhrl_oct26_30lb,W-9,30,1,Red Storm,Beetle Swarm,JD,Red Storm,2026-10-03T23:05:34.420000+00:00,180.58,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-11,nhrl_oct26_30lb,W-11,30,1,Synthesis 30,Spartan 30,KO,Synthesis 30,2026-10-03T23:14:48.540000+00:00,150.46,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-10,nhrl_oct26_30lb,W-10,30,1,ARES,quack.,JD,ARES,2026-10-03T23:22:28.300000+00:00,180.7,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-8,nhrl_oct26_30lb,W-8,30,1,KaZaA Lite,Phenomenon,JD,KaZaA Lite,2026-10-03T23:31:10.250000+00:00,180.75,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-59,nhrl_oct26_3lb,W-59,3,2,Happy BirthSLAY!,Eviscerator,JD,Happy BirthSLAY!,2026-10-03T23:39:38.960000+00:00,180.04,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_oct26_3lb/W-58,nhrl_oct26_3lb,W-58,3,2,Above Average,Silent Spring,TO,Silent Spring,2026-10-03T23:47:11.910000+00:00,32.09,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_oct26_3lb/W-57,nhrl_oct26_3lb,W-57,3,2,Chainsaw Kitty,Chaunacops,KO,Chaunacops,2026-10-03T23:52:45.260000+00:00,116.74,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_oct26_3lb/W-56,nhrl_oct26_3lb,W-56,3,2,Sidewinder,THOM,JD,THOM,2026-10-03T23:59:17.210000+00:00,180.79,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_12lb/W-8,nhrl_oct26_12lb,W-8,12,1,Xenomorph,Modus,KO,Modus,2026-10-04T00:06:04.950000+00:00,118.05,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-9,nhrl_oct26_12lb,W-9,12,1,ANNIHILATOR,Caldera 12,KO,Caldera 12,2026-10-04T00:17:06.390000+00:00,82.61,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-10,nhrl_oct26_12lb,W-10,12,1,skywalker,Minun and Plusle,KO,Minun and Plusle,2026-10-04T00:22:54.050000+00:00,100.95,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-11,nhrl_oct26_12lb,W-11,12,1,Larg,Supernova,KO,Supernova,2026-10-04T00:29:15.420000+00:00,127.58,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-13,nhrl_oct26_30lb,W-13,30,1,ARES,Synthesis 30,KO,Synthesis 30,2026-10-04T00:39:58.140000+00:00,52.86,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-12,nhrl_oct26_30lb,W-12,30,1,KaZaA Lite,Red Storm,JD,KaZaA Lite,2026-10-04T00:50:46.080000+00:00,180.92,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-61,nhrl_oct26_3lb,W-61,3,2,Silent Spring,Happy BirthSLAY!,JD,Silent Spring,2026-10-04T00:59:45.600000+00:00,180.4,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_12lb/W-12,nhrl_oct26_12lb,W-12,12,1,Modus,Caldera 12,KO,Modus,2026-10-04T01:18:49.880000+00:00,44.12,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_12lb/W-13,nhrl_oct26_12lb,W-13,12,1,Minun and Plusle,Supernova,TO,Supernova,2026-10-04T01:25:41.790000+00:00,107.21,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_oct26_30lb/W-14,nhrl_oct26_30lb,W-14,30,1,KaZaA Lite,Synthesis 30,JD,KaZaA Lite,2026-10-04T01:34:42.070000+00:00,180.93,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_oct26_3lb/W-62,nhrl_oct26_3lb,W-62,3,2,Chaunacops,Silent Spring,KO,Chaunacops,2026-10-04T01:44:44.830000+00:00,154.17,"[""Cage-2-Overhead-High""]",0.2.0
 nhrl_oct26_12lb/W-14,nhrl_oct26_12lb,W-14,12,1,Modus,Supernova,KO,Modus,2026-10-04T01:56:24.020000+00:00,98.98,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_3lb/EX-5b2fdcef74fb4d91,nhrl_nov26pro_3lb,EX-5b2fdcef74fb4d91,3,2,Pipeline,:3,TO,Pipeline,2026-11-07T15:23:43.690000+00:00,103.31,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_3lb/EX-899063dd5a334697,nhrl_nov26pro_3lb,EX-899063dd5a334697,3,2,Above Average,Zenith,JD,Zenith,2026-11-07T15:41:27.750000+00:00,180.25,"[""Cage-2-Overhead-High""]",0.2.0
@@ -648,7 +778,10 @@ nhrl_nov26pro_12lb/EX-90c620f4fa6841d3,nhrl_nov26pro_12lb,EX-90c620f4fa6841d3,12
 nhrl_nov26pro_12lb/EX-2c5d8ebe49d742d4,nhrl_nov26pro_12lb,EX-2c5d8ebe49d742d4,12,1,Xupa Cabra,Bumbleblitz,TO,Bumbleblitz,2026-11-07T19:40:39.870000+00:00,24.13,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_12lb/EX-eb94a23f93c946ff,nhrl_nov26pro_12lb,EX-eb94a23f93c946ff,12,1,Grandeur,FTP,TO,Grandeur,2026-11-07T19:51:18.970000+00:00,24.03,"[""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_12lb/EX-ccb636fc7c3b4698,nhrl_nov26pro_12lb,EX-ccb636fc7c3b4698,12,1,Grim Ripper (12lb),Saiko!,TO,Saiko!,2026-11-07T19:56:50.550000+00:00,54.45,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_nov26pro_3lb/EX-9d3a6c888c374ae3,nhrl_nov26pro_3lb,EX-9d3a6c888c374ae3,3,2,Pipeline,Floodgate,KO,Pipeline,2026-11-07T20:02:54.940000+00:00,108.06,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_nov26pro_3lb/EX-248ef1f4f2fd4934,nhrl_nov26pro_3lb,EX-248ef1f4f2fd4934,3,2,Sting Operation,Above Average,JD,Above Average,2026-11-07T20:20:58.630000+00:00,180.37,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_3lb/EX-d1c5ca4a32c8409c,nhrl_nov26pro_3lb,EX-d1c5ca4a32c8409c,3,2,Zenith,Red Herring,JD,Zenith,2026-11-07T20:29:16.220000+00:00,180.78,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_nov26pro_3lb/EX-b3b1c5b715e84911,nhrl_nov26pro_3lb,EX-b3b1c5b715e84911,3,2,Corsário,Eviscerator,TO,Eviscerator,2026-11-07T20:36:43.180000+00:00,83.82,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_3lb/EX-4e8cf64a4a304387,nhrl_nov26pro_3lb,EX-4e8cf64a4a304387,3,2,John Undercutter,Jackalope,JD,Jackalope,2026-11-07T20:43:59.480000+00:00,180.52,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_3lb/EX-e3b7d4675ce94ed5,nhrl_nov26pro_3lb,EX-e3b7d4675ce94ed5,3,2,Sir Slicey,:3,JD,Sir Slicey,2026-11-07T20:50:57.980000+00:00,180.02,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_30lb/EX-9fed5a7683394a76,nhrl_nov26pro_30lb,EX-9fed5a7683394a76,30,1,Gargantuan,Black Rose,JD,Black Rose,2026-11-07T20:59:02.250000+00:00,180.75,"[""Cage-1-Overhead-High""]",0.1.0
@@ -664,12 +797,16 @@ nhrl_nov26pro_30lb/W-3,nhrl_nov26pro_30lb,W-3,30,1,Gargantuan,Dark Khaos,JD,Dark
 nhrl_nov26pro_30lb/W-2,nhrl_nov26pro_30lb,W-2,30,1,Synthesis 30,quack.,TO,quack.,2026-11-08T00:21:24.700000+00:00,67.3,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_30lb/W-1,nhrl_nov26pro_30lb,W-1,30,1,Touro Feather,Spartan 30,JD,Spartan 30,2026-11-08T00:27:51.440000+00:00,180.56,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_30lb/W-0,nhrl_nov26pro_30lb,W-0,30,1,KaZaA Lite,Black Rose,JD,Black Rose,2026-11-08T00:37:04.220000+00:00,180.78,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_nov26pro_3lb/W-0,nhrl_nov26pro_3lb,W-0,3,2,UNGA BUNGA,Above Average,TO,Above Average,2026-11-08T00:46:56.210000+00:00,41.79,"[""Cage-2-Overhead-High""]",0.2.0
+nhrl_nov26pro_3lb/W-1,nhrl_nov26pro_3lb,W-1,3,2,Pipeline,Jackalope,JD,Pipeline,2026-11-08T00:54:53.470000+00:00,180.53,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_3lb/W-2,nhrl_nov26pro_3lb,W-2,3,2,Zenith,Prince,KO,Zenith,2026-11-08T01:01:37.050000+00:00,99.95,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
+nhrl_nov26pro_3lb/W-3,nhrl_nov26pro_3lb,W-3,3,2,Eviscerator,Sir Slicey,JD,Sir Slicey,2026-11-08T01:07:05.360000+00:00,180.64,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_12lb/W-0,nhrl_nov26pro_12lb,W-0,12,1,Caldera 12,Torrent,JD,Caldera 12,2026-11-08T01:15:34.140000+00:00,180.86,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_12lb/W-1,nhrl_nov26pro_12lb,W-1,12,1,skywalker,FTP,KO,skywalker,2026-11-08T01:23:06.830000+00:00,129.17,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_12lb/W-3,nhrl_nov26pro_12lb,W-3,12,1,Grandeur,Luna,TO,Grandeur,2026-11-08T01:29:20.550000+00:00,67.45,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_30lb/W-5,nhrl_nov26pro_30lb,W-5,30,1,quack.,Dark Khaos,JD,Dark Khaos,2026-11-08T01:46:01.510000+00:00,180.49,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_30lb/W-4,nhrl_nov26pro_30lb,W-4,30,1,Black Rose,Spartan 30,JD,Black Rose,2026-11-08T01:55:22.120000+00:00,180.88,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
+nhrl_nov26pro_3lb/W-4,nhrl_nov26pro_3lb,W-4,3,2,Above Average,Pipeline,JD,Pipeline,2026-11-08T02:06:30.910000+00:00,180.09,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_3lb/W-5,nhrl_nov26pro_3lb,W-5,3,2,Zenith,Sir Slicey,JD,Zenith,2026-11-08T02:16:18.990000+00:00,180.01,"[""Cage-2-NE-High"", ""Cage-2-Overhead-High""]",0.2.0
 nhrl_nov26pro_12lb/W-4,nhrl_nov26pro_12lb,W-4,12,1,Caldera 12,skywalker,JD,skywalker,2026-11-08T02:26:40.260000+00:00,180.74,"[""Cage-1-Ceiling-High"", ""Cage-1-Overhead-High""]",0.1.0
 nhrl_nov26pro_12lb/W-5,nhrl_nov26pro_12lb,W-5,12,1,Bumbleblitz,Grandeur,JD,Grandeur,2026-11-08T02:35:27.630000+00:00,181.37,"[""Cage-1-Ceiling-High""]",0.1.0
