@@ -79,10 +79,17 @@ Impulse taken per hit, unresolved hits counted as limits (317 fights, 3,292 hits
   top-speed habit from its other fights predicts nothing once both robots' strength is known. At 30 lb,
   the speed reached 0.5 s from a standstill (from other fights) picks the winner 66% of the time. 3 lb
   shows no effect. Gear and choose motors for acceleration, not top speed.
-- **Verticals turn about 40% slower with the weapon up:** p90 turn rate 3.1 rad/s with the weapon at
-  speed against 5.3 rad/s without, same robot, same fight (-1.34 [-1.89, -0.78] rad/s, 42 robot-fights).
-  Floor speed is unchanged. Horizontals show no drop (only 12 robot-fights). Turning does not cost the
-  weapon speed (0.1% below 5 rad/s).
+- **Verticals turn only a little slower with the weapon up, less than first reported.** Over 0.5 s
+  windows (0.1 s steps carried too much heading noise), the p90 turn rate with the weapon at speed is
+  0.60 rad/s [0.18, 1.03] lower than with it off, same robot, same fight (2.0 against 2.7 rad/s, 39
+  robot-fights of vertical spinners, drums, beaters and eggbeaters). Taking each condition's heading noise
+  out shrinks this to 0.23 [-0.40, +0.85]. The true drop is 10 to 25%, not 40%, and a spinning weapon is
+  not the main limit on turning. Horizontals show no clear drop (11 robot-fights). Turning does not cost
+  the weapon speed (0.1% below 5 rad/s).
+- **Heading is steadier with a vertical weapon up.** The robot's heading wanders 6.5 degrees [3.6, 9.6]
+  less around its direction of travel with the weapon at speed (15 against 20 degrees, 36 robot-fights).
+  This could be the gyro resisting yaw wobble, drivers driving more smoothly with the weapon up, or the
+  camera seeing the robot differently with the weapon spinning.
 - **The first 30 s separates winners less.** Only driving at the opponent and acceleration do. From 30
   to 60 s, centre, starting hits and driving at the opponent all separate.
 - **Winners land more of their hits square:** a larger share of the hits they drive in have the
@@ -117,6 +124,23 @@ Win chance for two equally strong robots (robot strength fitted per year):
   points [+13, +56] within the same attacker; 177 hits, 41 robots). The best are hits losing 10 to 30%
   (74% move the target). Biting costs the attacker nothing visible: no weapon failure within 10 s after
   any of 268 bites.
+- **Energy a weapon loses per bite, as a distribution (design for the tail, not the average).** Of the
+  weapon tones heard at a hit, 29% [25, 33] show a real bite (over 5% of their energy lost); the rest
+  belong to the other robot or glanced. Among bites (1,787 readings at video hits, 2026 fights; random
+  moments with the robots apart give the chance falls, taken out):
+
+  | Energy lost per bite | p50 | p75 | p90 | p95 | p99 |
+  |---|---|---|---|---|---|
+  | All weights | 0.32 [0.29, 0.36] | 0.44 | 0.56 [0.51, 0.61] | 0.61 | 0.73 [0.59, 0.81] |
+  | Speed kept | 0.83 | 0.75 | 0.66 | 0.62 | 0.52 |
+  | 3 lb | 0.32 | 0.45 | 0.56 | 0.58 | 0.66 [0.54, 0.85] |
+  | 12 lb | 0.30 | 0.43 | 0.53 | 0.61 | 0.75 [0.55, 0.77] |
+
+  **One bite in six loses half the weapon's energy or more** (0.17 [0.12, 0.24]; 3 lb 0.18, 12 lb 0.12);
+  about one in a hundred loses three quarters (the speed halves). 30 lb is too uncertain to quote.
+  Horizontal weapons (undercutters and horizontal spinners, 79 readings, nearly all 12 lb) may lose more:
+  p50 0.41 and p90 0.73 [0.41, 0.77], against verticals' 0.32 and 0.57 [0.50, 0.63]. A weapon stopped
+  outright counts as a failure, not here.
 - **Spin-up:** to be at 90% speed for the first contact in 90% of fights, reach 90% within 2.4 s
   [2.1, 2.8] of the start at 3 lb, 2.1 s [1.95, 2.27] at 12 lb and **1.2 s [0.98, 1.55] at 30 lb**,
   where a quarter of weapons are not at speed by first contact.
