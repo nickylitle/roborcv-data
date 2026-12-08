@@ -4,7 +4,7 @@ Hit physics, driving, failures and weapon speeds for robot-combat fights at NHRL
 [roborcv](https://github.com/nickylitle/roborcv) from BrettZone's fight videos. Updated automatically
 as new fights are processed.
 
-**Last updated:** 2026-12-08 16:40 UTC. **Fights:** 1242 (3 lb: 601, 12 lb: 395, 30 lb: 246). **Hits:** 13161.
+**Last updated:** 2026-12-08 19:40 UTC. **Fights:** 1418 (3 lb: 601, 12 lb: 500, 30 lb: 317). **Hits:** 14155.
 
 ## Start here
 
