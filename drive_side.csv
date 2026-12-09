@@ -2159,50 +2159,168 @@ nhrl_mar25_30lb/W-5,r1mar25020-ares-emulsifier,30,ARES,Emulsifier,,,1,JD,180,180
 nhrl_mar25_30lb/W-5,r1mar25020-ares-emulsifier,30,Emulsifier,ARES,,,0,JD,180,180,1,,63,0,nan,nan,14.71,0.08173,0.1839,,35.4-42.3:0.83
 nhrl_mar25_30lb/W-6,r1mar25018-kazaalite-ares,30,KaZaA Lite,ARES,,,1,JD,180,180,1,,74,0,nan,nan,10.48,0.05823,0.2365,,42.0-50.7:0.97
 nhrl_mar25_30lb/W-6,r1mar25018-kazaalite-ares,30,ARES,KaZaA Lite,,,0,JD,180,180,1,,63,0,nan,nan,19.1,0.1061,0.2486,,35.1-64.8:0.98
+nhrl_mar25_3lb/EX-0177af88acb34320,smar25c5026-redpearl-tt,3,RED PEARL,T_T,,,1,JD,180,180,1,,298,0,nan,nan,0.5848,0.003249,0.05866,,
+nhrl_mar25_3lb/EX-0177af88acb34320,smar25c5026-redpearl-tt,3,T_T,RED PEARL,,,0,JD,180,180,1,,102,0,nan,nan,9.311,0.05173,0.3459,,0.0-6.6:0.77 136.8-153.3:0.89
+nhrl_mar25_3lb/EX-066481d51e35429a,smar25c6022-eviscerator-scottiesscra,3,Eviscerator,Scottie's Scrambler,,,1,JD,180,180,1,,185,0,nan,nan,3.752,0.02085,0.1351,,
+nhrl_mar25_3lb/EX-066481d51e35429a,smar25c6022-eviscerator-scottiesscra,3,Scottie's Scrambler,Eviscerator,,,0,JD,180,180,1,,177,0,nan,nan,4.342,0.02412,0.1171,,
+nhrl_mar25_3lb/EX-093fab80ac7548ee,smar25c6030-anubis-powersurgeii,3,Anubis,Power Surge III,,,0,TO,51,43.2,0,13 steps of travel clear of the other robot (needs 20),13,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-093fab80ac7548ee,smar25c6030-anubis-powersurgeii,3,Power Surge III,Anubis,,,1,TO,51,43.2,0,12 steps of travel clear of the other robot (needs 20),12,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-09bb214ef13b4077,a2uc-smar25c5042-grimripper-fragmentx,3,Grim Ripper,Fragment X,,,0,JD,180,180,1,,68,0,nan,nan,6.16,0.03422,0.1975,,
 nhrl_mar25_3lb/EX-09bb214ef13b4077,a2uc-smar25c5042-grimripper-fragmentx,3,Fragment X,Grim Ripper,,,1,JD,180,180,1,,106,1,44.4,109.2,61.59,0.3422,0.7532,44.4-109.2:0.65,
+nhrl_mar25_3lb/EX-0d36eb1ebb6f41c0,smar25c6026-countforkula-aurora,3,Count Forkula,Aurora,,,1,JD,180,180,1,,74,0,nan,nan,7.335,0.04075,0.1224,,30.6-39.6:0.92 64.5-74.1:0.97
+nhrl_mar25_3lb/EX-0d36eb1ebb6f41c0,smar25c6026-countforkula-aurora,3,Aurora,Count Forkula,,,0,JD,180,180,1,,53,0,nan,nan,3.873,0.02152,0.07835,,130.2-139.2:0.97 168.6-179.7:0.98
+nhrl_mar25_3lb/EX-117a88ba17934c81,smar25c5046-eruption-dollarstorep,3,Eruption,Dollar Store Punch,,,1,TO,20,10.1,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-117a88ba17934c81,smar25c5046-eruption-dollarstorep,3,Dollar Store Punch,Eruption,,,0,TO,20,10.1,0,12 steps of travel clear of the other robot (needs 20),12,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-16e0c41cbe4f4140,smar25c5047-bagheera-asbestos,3,Bagheera,Asbestos,,,1,TO,56,56,1,,40,0,nan,nan,0.3465,0.006177,0.03912,,
+nhrl_mar25_3lb/EX-16e0c41cbe4f4140,smar25c5047-bagheera-asbestos,3,Asbestos,Bagheera,,,0,TO,56,56,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-250190d65000430c,smar25c5031-prince-blink,3,Prince,Blink,,,1,JD,180,180,1,,82,0,nan,nan,2.074,0.01152,0.02322,,
+nhrl_mar25_3lb/EX-250190d65000430c,smar25c5031-prince-blink,3,Blink,Prince,,,0,JD,180,180,1,,56,0,nan,nan,9.783,0.05435,0.1207,,168.3-178.5:1.00
+nhrl_mar25_3lb/EX-25c48494488c4931,smar25c6035-sadoctopus-thunderbird,3,Sad Octopus,Thunderbird,,,1,TO,40,40,1,,33,0,nan,nan,1.573,0.03913,0.05486,,
+nhrl_mar25_3lb/EX-25c48494488c4931,smar25c6035-sadoctopus-thunderbird,3,Thunderbird,Sad Octopus,,,0,TO,40,40,0,15 steps of travel clear of the other robot (needs 20),15,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-26455036f7f6458f,a2uc-smar25c5038-thewallpt2-johnundercut,3,The Wall PT2,John Undercutter,,,1,KO,441,324.7,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-26455036f7f6458f,a2uc-smar25c5038-thewallpt2-johnundercut,3,John Undercutter,The Wall PT2,,,0,KO,441,324.7,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-2a4b767bbd1a4707,smar25c5035-basics-iceblade,3,Basics,Iceblade,,,1,JD,180,180,1,,28,0,nan,nan,2.294,0.01274,0.07551,,36.6-72.9:0.99 135.0-180.0:0.99
+nhrl_mar25_3lb/EX-2a4b767bbd1a4707,smar25c5035-basics-iceblade,3,Iceblade,Basics,,,0,JD,180,180,1,,130,0,nan,nan,4.605,0.02558,0.1099,,172.8-180.0:0.97
+nhrl_mar25_3lb/EX-2b1dae2f275a4b4b,smar25c6025-thethrongler-ghastley,3,The Throngler,Gh-Astley,,,1,TO,79,74.3,1,,33,0,nan,nan,17.98,0.2416,0.3618,,
+nhrl_mar25_3lb/EX-2b1dae2f275a4b4b,smar25c6025-thethrongler-ghastley,3,Gh-Astley,The Throngler,,,0,TO,79,74.3,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-2e0b76c8e8ef4cbe,smar25c6020-5microliters-brzrkr,3,5 microliters of blood,BRZRKR,,,1,JD,181,181,1,,127,0,nan,nan,10.12,0.05587,0.1417,,
+nhrl_mar25_3lb/EX-2e0b76c8e8ef4cbe,smar25c6020-5microliters-brzrkr,3,BRZRKR,5 microliters of blood,,,0,JD,181,181,1,,94,1,143.7,nan,34.84,0.1923,0.6895,143.7-170.7:0.64,
+nhrl_mar25_3lb/EX-2f510f66bb914d46,smar25c6031-repeater-elytra,3,Repeater,Elytra,,,0,TO,104,74.4,1,,46,0,nan,nan,0.8294,0.0111,0.05453,,
+nhrl_mar25_3lb/EX-2f510f66bb914d46,smar25c6031-repeater-elytra,3,Elytra,Repeater,,,1,TO,104,74.4,1,,28,0,nan,nan,3.599,0.04818,0.1193,,
+nhrl_mar25_3lb/EX-2ffcc4e188ab4445,smar25c5050-jellybaby-burntmarshma,3,Jelly Baby,Burnt Marshmallow,,,1,KO,122,101.1,1,,67,0,nan,nan,7.887,0.07778,0.2014,,
+nhrl_mar25_3lb/EX-2ffcc4e188ab4445,smar25c5050-jellybaby-burntmarshma,3,Burnt Marshmallow,Jelly Baby,,,0,KO,122,101.1,1,,59,1,21,nan,66.39,0.6547,0.9585,21.0-75.3:0.92,82.8-93.0:0.91
+nhrl_mar25_3lb/EX-337833ce5f0d4af3,smar25c5049-tilldeath-injection,3,Till Death,Injection!,,,0,JD,180,180,1,,100,0,nan,nan,5.798,0.03221,0.2084,,
+nhrl_mar25_3lb/EX-337833ce5f0d4af3,smar25c5049-tilldeath-injection,3,Injection!,Till Death,,,1,JD,180,180,1,,138,0,nan,nan,1.913,0.01063,0.0602,,
+nhrl_mar25_3lb/EX-3406928686544e02,smar25c5040-fangtooth-alicorn,3,Fang Tooth,Alicorn,,,1,TO,39,4.2,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-3406928686544e02,smar25c5040-fangtooth-alicorn,3,Alicorn,Fang Tooth,,,0,TO,39,4.2,0,4 steps of travel clear of the other robot (needs 20),4,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-3560df1afa1c47ea,smar25c5029-seadragonsro-sadoctopus,3,Sea Dragon's Roar,Sad Octopus,,,1,TO,154,138.1,1,,20,0,nan,nan,22.38,0.1618,0.2569,,
+nhrl_mar25_3lb/EX-3560df1afa1c47ea,smar25c5029-seadragonsro-sadoctopus,3,Sad Octopus,Sea Dragon's Roar,,,0,TO,154,138.1,1,,48,0,nan,nan,11.31,0.08181,0.1308,,
+nhrl_mar25_3lb/EX-35f2e30c0b97407e,smar25c5054-thewallpt2-hotcake,3,The Wall PT2,Hotcake,,,1,JD,295,295,1,,36,0,nan,nan,68.13,0.2308,0.4447,,
+nhrl_mar25_3lb/EX-35f2e30c0b97407e,smar25c5054-thewallpt2-hotcake,3,Hotcake,The Wall PT2,,,0,JD,295,295,1,,108,0,nan,nan,14.6,0.04947,0.1134,,264.3-284.4:0.95
+nhrl_mar25_3lb/EX-3a0769c6b8e34d2f,smar25c6021-tacogong-thunderbird,3,Taco Gong,Thunderbird,,,0,KO,125,102.1,1,,33,0,nan,nan,4.873,0.04764,0.1171,,26.4-34.8:0.99
+nhrl_mar25_3lb/EX-3a0769c6b8e34d2f,smar25c6021-tacogong-thunderbird,3,Thunderbird,Taco Gong,,,1,KO,125,102.1,1,,55,0,nan,nan,15.15,0.1481,0.2567,,
+nhrl_mar25_3lb/EX-3ac0c0dccb344ab0,smar25c6034-turbofiend-knight,3,TurboFIEND,Knight,,,1,TO,42,22.5,0,13 steps of travel clear of the other robot (needs 20),13,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-3ac0c0dccb344ab0,smar25c6034-turbofiend-knight,3,Knight,TurboFIEND,,,0,TO,42,22.5,0,18 steps of travel clear of the other robot (needs 20),18,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-3ff7c1abf5ae4766,smar25c5041-redpanda-trickorbeate,3,Red Panda,Trick or Beater V2,,,1,TO,43,41.1,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-3ff7c1abf5ae4766,smar25c5041-redpanda-trickorbeate,3,Trick or Beater V2,Red Panda,,,0,TO,43,41.1,0,14 steps of travel clear of the other robot (needs 20),14,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-4018b64c71f94537,smar25c5021-anubis-stingoperati,3,Anubis,Sting Operation,,,0,TO,90,15.7,0,12 steps of travel clear of the other robot (needs 20),12,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-4018b64c71f94537,smar25c5021-anubis-stingoperati,3,Sting Operation,Anubis,,,1,TO,90,15.7,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-465bf8e4280242fc,smar25c5045-countforkula-mera,3,Count Forkula,Mera,,,1,JD,181,181,1,,107,0,nan,nan,10.14,0.05595,0.1567,,
+nhrl_mar25_3lb/EX-465bf8e4280242fc,smar25c5045-countforkula-mera,3,Mera,Count Forkula,,,0,JD,181,181,1,,83,0,nan,nan,18.35,0.1013,0.4107,,
+nhrl_mar25_3lb/EX-488435519aeb4630,smar25c5028-g421violatio-sasquatch,3,G421 Violation,Sasquatch,,,1,KO,77,57.1,1,,52,0,nan,nan,11.73,0.2047,0.5136,,24.0-33.0:0.94
+nhrl_mar25_3lb/EX-488435519aeb4630,smar25c5028-g421violatio-sasquatch,3,Sasquatch,G421 Violation,,,0,KO,77,57.1,1,,38,0,nan,nan,0.2543,0.004439,0.0268,,24.6-49.5:0.99
+nhrl_mar25_3lb/EX-4926940623694507,smar25c6042-prince-brzrkr,3,Prince,BRZRKR,,,1,TO,136,128.5,1,,55,0,nan,nan,3.587,0.02787,0.2883,,82.2-115.8:0.99
+nhrl_mar25_3lb/EX-4926940623694507,smar25c6042-prince-brzrkr,3,BRZRKR,Prince,,,0,TO,136,128.5,1,,25,0,nan,nan,24.28,0.1887,0.368,,106.8-115.8:1.00
+nhrl_mar25_3lb/EX-50a772413e72469a,smar25c6039-moneyshot-eraseyourdna,3,Money Shot,erase your DNA,,,1,KO,86,68.6,1,,44,0,nan,nan,0.5333,0.007763,0.03485,,
+nhrl_mar25_3lb/EX-50a772413e72469a,smar25c6039-moneyshot-eraseyourdna,3,erase your DNA,Money Shot,,,0,KO,86,68.6,0,15 steps of travel clear of the other robot (needs 20),15,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-5fdd600dcd2a4baa,smar25c6023-vaportrail-eventhorizon,3,Vapor Trail,Event Horizon,,,1,KO,815,109.3,1,,29,0,nan,nan,7.786,0.0711,0.1608,,
+nhrl_mar25_3lb/EX-5fdd600dcd2a4baa,smar25c6023-vaportrail-eventhorizon,3,Event Horizon,Vapor Trail,,,0,KO,815,109.3,1,,40,0,nan,nan,0.2946,0.00269,0.01803,,63.0-104.7:1.00
 nhrl_mar25_3lb/EX-64ab3424aa874a4e,smar25c5016-fragmentx-knight,3,Fragment X,Knight,,,1,TO,39,36.3,1,,24,0,nan,nan,0.8646,0.02382,0.04815,,
 nhrl_mar25_3lb/EX-64ab3424aa874a4e,smar25c5016-fragmentx-knight,3,Knight,Fragment X,,,0,TO,39,36.3,0,19 steps of travel clear of the other robot (needs 20),19,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-6fad0ead9fdd470e,smar25c6038-dreamline-aurora,3,Dreamline,Aurora,,,0,JD,180,180,1,,64,0,nan,nan,13.91,0.07725,0.1691,,32.1-44.7:0.95
+nhrl_mar25_3lb/EX-6fad0ead9fdd470e,smar25c6038-dreamline-aurora,3,Aurora,Dreamline,,,1,JD,180,180,1,,56,0,nan,nan,33,0.1833,0.4792,,32.1-49.2:0.93
+nhrl_mar25_3lb/EX-70a698d7da404fb0,smar25c6043-redflag-kernelpanic,3,Red Flag,Kernel Panic,,,1,JD,180,180,1,,91,0,nan,nan,1.443,0.008017,0.02206,,
+nhrl_mar25_3lb/EX-70a698d7da404fb0,smar25c6043-redflag-kernelpanic,3,Kernel Panic,Red Flag,,,0,JD,180,180,1,,32,0,nan,nan,24.68,0.1371,0.2814,,
+nhrl_mar25_3lb/EX-78a5627d3e3c4654,smar25c6033-redpearl-eviscerator,3,RED PEARL,Eviscerator,,,0,KO,131,116.1,1,,70,0,nan,nan,2.271,0.01956,0.08185,,
+nhrl_mar25_3lb/EX-78a5627d3e3c4654,smar25c6033-redpearl-eviscerator,3,Eviscerator,RED PEARL,,,1,KO,131,116.1,1,,58,0,nan,nan,0.7768,0.006691,0.04388,,
+nhrl_mar25_3lb/EX-79d0fa0a02fc40df,smar25c5053-beansupremer-tinytoucan,3,Bean Supreme Refried,Tiny Toucan,,,1,JD,180,180,1,,117,0,nan,nan,11.73,0.06517,0.337,,
+nhrl_mar25_3lb/EX-79d0fa0a02fc40df,smar25c5053-beansupremer-tinytoucan,3,Tiny Toucan,Bean Supreme Refried,,,0,JD,180,180,1,,115,1,126.6,nan,60.32,0.3351,0.9826,126.6-169.8:0.94,
+nhrl_mar25_3lb/EX-84d98062c1654990,smar25c5032-eruption-underdestruc,3,Eruption,Under Destruction,,,1,JD,180,180,1,,99,0,nan,nan,9.242,0.05135,0.2321,,
+nhrl_mar25_3lb/EX-84d98062c1654990,smar25c5032-eruption-underdestruc,3,Under Destruction,Eruption,,,0,JD,180,180,1,,76,0,nan,nan,4.22,0.02345,0.1316,,
+nhrl_mar25_3lb/EX-87459dad43914de6,smar25c6036-seadragonsro-tacogong,3,Sea Dragon's Roar,Taco Gong,,,1,KO,108,87.6,1,,27,0,nan,nan,1.743,0.0199,0.06976,,
+nhrl_mar25_3lb/EX-87459dad43914de6,smar25c6036-seadragonsro-tacogong,3,Taco Gong,Sea Dragon's Roar,,,0,KO,108,87.6,1,,27,1,10.5,nan,43.65,0.4982,0.5986,10.5-41.1:0.59,
 nhrl_mar25_3lb/EX-8ce5c8e090eb4064,a2uc-smar25c6016-triharder-wheeliebigde,3,Tri-Harder,Wheelie Big Dealie,,,0,JD,180,180,1,,51,0,nan,nan,6.32,0.03511,0.09817,,
 nhrl_mar25_3lb/EX-8ce5c8e090eb4064,a2uc-smar25c6016-triharder-wheeliebigde,3,Wheelie Big Dealie,Tri-Harder,,,1,JD,180,180,1,,59,0,nan,nan,2.731,0.01517,0.0433,,
 nhrl_mar25_3lb/EX-8e0e230c97794fa0,a2uc-smar25c5055-hodor-badluck,3,HODOR,Bad Luck,,,1,JD,180,180,1,,63,0,nan,nan,11.61,0.06452,0.1573,,
 nhrl_mar25_3lb/EX-8e0e230c97794fa0,a2uc-smar25c5055-hodor-badluck,3,Bad Luck,HODOR,,,0,JD,180,180,1,,73,1,19.2,nan,158,0.8778,0.9892,19.2-179.7:0.93,
 nhrl_mar25_3lb/EX-903c1b7950344832,a2uc-smar25c5023-wheeliebigde-thekraken,3,Wheelie Big Dealie,The Kraken,,,1,JD,180,180,1,,135,0,nan,nan,3.665,0.02036,0.1545,,
 nhrl_mar25_3lb/EX-903c1b7950344832,a2uc-smar25c5023-wheeliebigde-thekraken,3,The Kraken,Wheelie Big Dealie,,,0,JD,180,180,1,,82,0,nan,nan,26.41,0.1467,0.3242,,173.7-180.0:0.81
+nhrl_mar25_3lb/EX-93c39efff3a74fb5,smar25c6041-poweron-5microliters,3,power on,5 microliters of blood,,,0,TO,57,50.4,0,8 steps of travel clear of the other robot (needs 20),8,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-93c39efff3a74fb5,smar25c6041-poweron-5microliters,3,5 microliters of blood,power on,,,1,TO,57,50.4,1,,30,0,nan,nan,0.2005,0.003979,0.02114,,
+nhrl_mar25_3lb/EX-9e367374433f49eb,smar25c6018-aurora-dollarstorep,3,Aurora,Dollar Store Punch,,,0,KO,140,102.6,1,,72,0,nan,nan,0.8245,0.008036,0.0439,,
+nhrl_mar25_3lb/EX-9e367374433f49eb,smar25c6018-aurora-dollarstorep,3,Dollar Store Punch,Aurora,,,1,KO,140,102.6,1,,69,0,nan,nan,0.9245,0.009011,0.03987,,
+nhrl_mar25_3lb/EX-9e9501dff29d40e5,smar25c5043-sasquatch-count3rpunch,3,Sasquatch,Count3rPunch,,,0,KO,60,37,0,7 steps of travel clear of the other robot (needs 20),7,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-9e9501dff29d40e5,smar25c5043-sasquatch-count3rpunch,3,Count3rPunch,Sasquatch,,,1,KO,60,37,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-a52c444a578d4877,smar25c5025-knight-alicorn,3,Knight,Alicorn,,,1,KO,92,65.8,1,,107,0,nan,nan,3.498,0.053,0.1513,,
+nhrl_mar25_3lb/EX-a52c444a578d4877,smar25c5025-knight-alicorn,3,Alicorn,Knight,,,0,KO,92,65.8,1,,40,0,nan,nan,3.16,0.04788,0.1379,,58.8-66.0:0.54
+nhrl_mar25_3lb/EX-a571cc6733fe4659,smar25c5027-cookiecrumbl-trashpanda,3,Cookie Crumbler,Trash Panda,,,1,KO,142,112.4,1,,53,0,nan,nan,0.7324,0.006511,0.02507,,
+nhrl_mar25_3lb/EX-a571cc6733fe4659,smar25c5027-cookiecrumbl-trashpanda,3,Trash Panda,Cookie Crumbler,,,0,KO,142,112.4,1,,35,0,nan,nan,1.486,0.01321,0.02696,,
 nhrl_mar25_3lb/EX-a9cd05c535b54b8d,a2uc-smar25c6032-attackscoot-redflag,3,Attack Scoot,Red Flag,,,0,TO,50,50,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-a9cd05c535b54b8d,a2uc-smar25c6032-attackscoot-redflag,3,Red Flag,Attack Scoot,,,1,TO,50,50,0,9 steps of travel clear of the other robot (needs 20),9,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-ae73b9c0a8df4bce,smar25c5048-jackalope-updraft,3,Jackalope,Updraft,,,1,JD,180,180,1,,55,0,nan,nan,16.13,0.0896,0.2,,22.5-29.1:0.85
+nhrl_mar25_3lb/EX-ae73b9c0a8df4bce,smar25c5048-jackalope-updraft,3,Updraft,Jackalope,,,0,JD,180,180,1,,37,0,nan,nan,18.88,0.1049,0.1879,,
+nhrl_mar25_3lb/EX-b7b33995009a4a66,smar25c5052-stingoperati-elytra,3,Sting Operation,Elytra,,,0,KO,72,53.9,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-b7b33995009a4a66,smar25c5052-stingoperati-elytra,3,Elytra,Sting Operation,,,1,KO,72,53.9,0,11 steps of travel clear of the other robot (needs 20),11,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-be60958533c94535,smar25c5044-knucklesandw-g421violatio,3,Knuckle Sandwich,G421 Violation,,,1,TO,12,12,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-be60958533c94535,smar25c5044-knucklesandw-g421violatio,3,G421 Violation,Knuckle Sandwich,,,0,TO,12,12,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-c045b422f39347ff,a2uc-smar25c6045-polywhiipv2-johnundercut,3,Poly whiip v2,John Undercutter,,,0,JD,180,180,1,,59,0,nan,nan,6.185,0.03436,0.1157,,94.5-97.5:0.50
 nhrl_mar25_3lb/EX-c045b422f39347ff,a2uc-smar25c6045-polywhiipv2-johnundercut,3,John Undercutter,Poly whiip v2,,,1,JD,180,180,1,,38,0,nan,nan,6.837,0.03798,0.1202,,
+nhrl_mar25_3lb/EX-c14a1abc9b8b4a79,smar25c5033-moneyshot-bagheera,3,Money Shot,Bagheera,,,1,KO,73,70.8,1,,22,0,nan,nan,0.7724,0.01091,0.01726,,60.6-70.8:0.97
+nhrl_mar25_3lb/EX-c14a1abc9b8b4a79,smar25c5033-moneyshot-bagheera,3,Bagheera,Money Shot,,,0,KO,73,70.8,0,8 steps of travel clear of the other robot (needs 20),8,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-c17319189664445d,smar25c5036-impakt-5microliters,3,IMPAKT,5 microliters of blood,,,1,TO,132,117.5,1,,53,0,nan,nan,3.985,0.03389,0.05565,,
+nhrl_mar25_3lb/EX-c17319189664445d,smar25c5036-impakt-5microliters,3,5 microliters of blood,IMPAKT,,,0,TO,132,117.5,1,,46,0,nan,nan,4.339,0.03689,0.1106,,
 nhrl_mar25_3lb/EX-c3283f2e33384103,smar25c5019-fiddlesticks-eraseyourdna,3,FIDDLESTICKS!,erase your DNA,,,1,JD,250,250,1,,105,1,233.4,nan,24.32,0.0972,0.789,233.4-244.8:0.78,0.0-58.2:1.00 224.4-231.9:0.82
 nhrl_mar25_3lb/EX-c3283f2e33384103,smar25c5019-fiddlesticks-eraseyourdna,3,erase your DNA,FIDDLESTICKS!,,,0,JD,250,250,1,,66,0,nan,nan,2.461,0.009835,0.06749,,0.0-115.8:0.99 160.5-168.0:0.94
+nhrl_mar25_3lb/EX-c4aebdbadd99430e,smar25c6028-jellybaby-jackalope,3,Jelly Baby,Jackalope,,,0,JD,180,180,1,,33,0,nan,nan,20.79,0.1155,0.2374,,
+nhrl_mar25_3lb/EX-c4aebdbadd99430e,smar25c6028-jellybaby-jackalope,3,Jackalope,Jelly Baby,,,1,JD,180,180,1,,67,0,nan,nan,38.74,0.2152,0.5837,,
+nhrl_mar25_3lb/EX-c5a34cceed684ea2,smar25c5034-mako-fiddlesticks,3,Mako,FIDDLESTICKS!,,,1,TO,23,18.6,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-c5a34cceed684ea2,smar25c5034-mako-fiddlesticks,3,FIDDLESTICKS!,Mako,,,0,TO,23,18.6,0,2 steps of travel clear of the other robot (needs 20),2,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-c5accc5529424298,a2uc-smar25c5022-attackscoot-flashpoint,3,Attack Scoot,Flashpoint,,,0,TO,170,135.5,1,,35,0,nan,nan,4.942,0.03644,0.1616,,26.7-36.3:0.99
 nhrl_mar25_3lb/EX-c5accc5529424298,a2uc-smar25c5022-attackscoot-flashpoint,3,Flashpoint,Attack Scoot,,,1,TO,170,135.5,1,,30,1,46.5,nan,65.8,0.4852,0.6257,46.5-134.1:0.57,
+nhrl_mar25_3lb/EX-cba6739df135479b,smar25c5030-knucklesandw-count3rpunch,3,Knuckle Sandwich,Count3rPunch,,,1,TO,21,21,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-cba6739df135479b,smar25c5030-knucklesandw-count3rpunch,3,Count3rPunch,Knuckle Sandwich,,,0,TO,21,21,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-d6c78cd6366b4685,a2uc-smar25c6037-thethrongler-wheeliebigde,3,The Throngler,Wheelie Big Dealie,,,1,TO,24,16.9,0,19 steps of travel clear of the other robot (needs 20),19,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-d6c78cd6366b4685,a2uc-smar25c6037-thethrongler-wheeliebigde,3,Wheelie Big Dealie,The Throngler,,,0,TO,24,16.9,0,7 steps of travel clear of the other robot (needs 20),7,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-d7b5f57913a04992,smar25c6029-buffalowings-redpanda,3,Buffalo Wings,Red Panda,,,0,JD,180,180,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-d7b5f57913a04992,smar25c6029-buffalowings-redpanda,3,Red Panda,Buffalo Wings,,,1,JD,180,180,1,,91,1,124.5,nan,42.49,0.236,0.7999,124.5-174.6:0.67,
 nhrl_mar25_3lb/EX-db11cd3318b74fe1,a2uc-smar25c6044-onnamusha-attackscoot,3,Onna-musha,Attack Scoot,,,0,JD,180,180,1,,119,1,51.3,162.9,114.2,0.6343,0.9984,51.3-160.2:0.94,
 nhrl_mar25_3lb/EX-db11cd3318b74fe1,a2uc-smar25c6044-onnamusha-attackscoot,3,Attack Scoot,Onna-musha,,,1,JD,180,180,1,,115,1,95.1,nan,90.56,0.5031,0.9884,95.1-180.0:0.91,
 nhrl_mar25_3lb/EX-dd476810bc51453c,smar25c5024-mera-dreamline,3,Mera,Dreamline,,,0,TO,32,28.9,0,16 steps of travel clear of the other robot (needs 20),16,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-dd476810bc51453c,smar25c5024-mera-dreamline,3,Dreamline,Mera,,,1,TO,32,28.9,0,8 steps of travel clear of the other robot (needs 20),8,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/EX-e2c13a73e3fa42b3,smar25c5018-underdestruc-dreamline,3,Under Destruction,Dreamline,,,1,JD,180,180,1,,90,0,nan,nan,1.793,0.009959,0.06681,,
 nhrl_mar25_3lb/EX-e2c13a73e3fa42b3,smar25c5018-underdestruc-dreamline,3,Dreamline,Under Destruction,,,0,JD,180,180,1,,107,0,nan,nan,5.789,0.03216,0.08891,,
+nhrl_mar25_3lb/EX-e2f3d2b61a9547ee,smar25c5037-caldera-beansupremer,3,Caldera,Bean Supreme Refried,,,0,KO,167,126.3,1,,92,0,nan,nan,4.02,0.03183,0.09337,,
+nhrl_mar25_3lb/EX-e2f3d2b61a9547ee,smar25c5037-caldera-beansupremer,3,Bean Supreme Refried,Caldera,,,1,KO,167,126.3,1,,80,0,nan,nan,0.8608,0.006815,0.01837,,
+nhrl_mar25_3lb/EX-e4e949cbabbe4548,smar25c6040-buckbumble-fiddlesticks,3,Buck Bumble,FIDDLESTICKS!,,,0,JD,180,180,0,0 steps of travel clear of the other robot (needs 20),0,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-e4e949cbabbe4548,smar25c6040-buckbumble-fiddlesticks,3,FIDDLESTICKS!,Buck Bumble,,,1,JD,180,180,1,,68,0,nan,nan,4.156,0.02309,0.2189,,160.2-174.0:0.73
 nhrl_mar25_3lb/EX-e758dd88c8574d6d,smar25c6024-zenith-triharder,3,Zenith,Tri-Harder,,,1,JD,180,180,1,,133,0,nan,nan,0.9846,0.00547,0.0255,,
 nhrl_mar25_3lb/EX-e758dd88c8574d6d,smar25c6024-zenith-triharder,3,Tri-Harder,Zenith,,,0,JD,180,180,1,,51,0,nan,nan,3.114,0.0173,0.08572,,
+nhrl_mar25_3lb/EX-e77a4c2d75d54583,smar25c5039-hodor-mcbmastercon,3,HODOR,MCB - Master Control Bot,,,0,JD,180,180,1,,27,0,nan,nan,27.52,0.1529,0.5184,,111.6-139.2:0.98 142.2-179.1:0.80
+nhrl_mar25_3lb/EX-e77a4c2d75d54583,smar25c5039-hodor-mcbmastercon,3,MCB - Master Control Bot,HODOR,,,1,JD,180,180,1,,38,0,nan,nan,19.13,0.1063,0.345,,111.6-127.2:0.99
 nhrl_mar25_3lb/EX-e7e7fd3af57442d2,a2uc-smar25c5015-fangtooth-grimripper,3,Fang Tooth,Grim Ripper,,,0,KO,231,188.3,1,,24,0,nan,nan,28.57,0.1516,0.319,,
 nhrl_mar25_3lb/EX-e7e7fd3af57442d2,a2uc-smar25c5015-fangtooth-grimripper,3,Grim Ripper,Fang Tooth,,,1,KO,231,188.3,1,,31,0,nan,nan,14.02,0.0744,0.1204,,
+nhrl_mar25_3lb/EX-e815af58a7bc4739,smar25c6019-iceblade-trickorbeate,3,Iceblade,Trick or Beater V2,,,1,JD,181,181,1,,108,0,nan,nan,7.427,0.04099,0.1258,,
+nhrl_mar25_3lb/EX-e815af58a7bc4739,smar25c6019-iceblade-trickorbeate,3,Trick or Beater V2,Iceblade,,,0,JD,181,181,1,,77,0,nan,nan,5.913,0.03263,0.2682,,153.3-164.4:0.97
+nhrl_mar25_3lb/EX-ea95708763a64a94,smar25c6015-ghastley-cookiecrumbl,3,Gh-Astley,Cookie Crumbler,,,1,JD,180,180,1,,108,0,nan,nan,1.477,0.008205,0.05005,,
+nhrl_mar25_3lb/EX-ea95708763a64a94,smar25c6015-ghastley-cookiecrumbl,3,Cookie Crumbler,Gh-Astley,,,0,JD,180,180,1,,156,0,nan,nan,13.55,0.07529,0.2707,,
+nhrl_mar25_3lb/EX-eda3ad2a2e324d37,smar25c5051-anubis-catch22,3,Anubis,Catch-22,,,1,JD,180,180,0,11 steps of travel clear of the other robot (needs 20),11,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-eda3ad2a2e324d37,smar25c5051-anubis-catch22,3,Catch-22,Anubis,,,0,JD,180,180,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-eeebc3f346dd47ce,smar25c6027-frycook-stingoperati,3,FryCook,Sting Operation,,,0,JD,242,242,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/EX-eeebc3f346dd47ce,smar25c6027-frycook-stingoperati,3,Sting Operation,FryCook,,,1,JD,242,242,1,,62,0,nan,nan,11.56,0.04777,0.1855,,34.8-42.6:0.82 47.7-183.6:0.85
 nhrl_mar25_3lb/EX-f4ba76fcacaa473d,smar25c5014-eventhorizon-redpearl,3,Event Horizon,RED PEARL,,,1,JD,180,180,1,,87,0,nan,nan,7.857,0.04365,0.1495,,
 nhrl_mar25_3lb/EX-f4ba76fcacaa473d,smar25c5014-eventhorizon-redpearl,3,RED PEARL,Event Horizon,,,0,JD,180,180,1,,116,0,nan,nan,8.359,0.04644,0.1958,,100.2-108.0:0.72
 nhrl_mar25_3lb/EX-fba247309c6042ea,smar25c5017-blink-salvaje,3,Blink,SALVAJE,,,0,JD,180,180,1,,136,0,nan,nan,1.38,0.007665,0.02048,,
 nhrl_mar25_3lb/EX-fba247309c6042ea,smar25c5017-blink-salvaje,3,SALVAJE,Blink,,,1,JD,180,180,1,,47,0,nan,nan,19.91,0.1106,0.1573,,
 nhrl_mar25_3lb/EX-fc546cbc4fdc4438,a2uc-smar25c5020-johnundercut-badluck,3,John Undercutter,Bad Luck,,,1,JD,180,180,1,,110,0,nan,nan,3.666,0.02037,0.07621,,
 nhrl_mar25_3lb/EX-fc546cbc4fdc4438,a2uc-smar25c5020-johnundercut-badluck,3,Bad Luck,John Undercutter,,,0,JD,180,180,1,,136,1,8.1,nan,160.7,0.8928,0.9953,8.1-178.8:0.92,
+nhrl_mar25_3lb/EX-fd27eace9cf7445c,smar25c6017-bagheera-buckbumble,3,Bagheera,Buck Bumble,,,1,JD,180,180,1,,82,0,nan,nan,2.513,0.01396,0.07092,,
+nhrl_mar25_3lb/EX-fd27eace9cf7445c,smar25c6017-bagheera-buckbumble,3,Buck Bumble,Bagheera,,,0,JD,180,180,0,1 steps of travel clear of the other robot (needs 20),1,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/W-11,smar25c6009-seadragonsro-underdestruc,3,Sea Dragon's Roar,Under Destruction,,,0,JD,180,180,1,,44,0,nan,nan,8.791,0.04884,0.1048,,
+nhrl_mar25_3lb/W-11,smar25c6009-seadragonsro-underdestruc,3,Under Destruction,Sea Dragon's Roar,,,1,JD,180,180,1,,53,0,nan,nan,12.95,0.07195,0.3371,,17.4-36.0:0.99
 nhrl_mar25_3lb/W-13,a2uc-smar25c6012-dollarstorep-wheeliebigde,3,Dollar Store Punch,Wheelie Big Dealie,,,1,TO,118,102.5,1,,34,0,nan,nan,7.488,0.07298,0.1204,,
 nhrl_mar25_3lb/W-13,a2uc-smar25c6012-dollarstorep-wheeliebigde,3,Wheelie Big Dealie,Dollar Store Punch,,,0,TO,118,102.5,1,,34,0,nan,nan,21.34,0.208,0.3362,,
+nhrl_mar25_3lb/W-15,smar25c6014-powersurgeii-caldera,3,Power Surge III,Caldera,,,0,KO,142,123.4,1,,76,1,17.7,nan,98.43,0.7964,0.9787,17.7-121.2:0.87,
+nhrl_mar25_3lb/W-15,smar25c6014-powersurgeii-caldera,3,Caldera,Power Surge III,,,1,KO,142,123.4,1,,153,0,nan,nan,11.92,0.09646,0.3561,,
+nhrl_mar25_3lb/W-17,smar25c6013-pipelinepunc-salvaje,3,Pipeline Punch,SALVAJE,,,1,KO,151,131,1,,104,0,nan,nan,1.317,0.01004,0.0614,,20.1-26.7:0.73
+nhrl_mar25_3lb/W-17,smar25c6013-pipelinepunc-salvaje,3,SALVAJE,Pipeline Punch,,,0,KO,151,131,1,,35,0,nan,nan,19.4,0.148,0.2233,,
 nhrl_mar25_3lb/W-25,a2uc-smar25c5011-g421violatio-johnundercut,3,G421 Violation,John Undercutter,,,1,JD,180,180,1,,91,0,nan,nan,2.037,0.01132,0.04657,,
 nhrl_mar25_3lb/W-25,a2uc-smar25c5011-g421violatio-johnundercut,3,John Undercutter,G421 Violation,,,0,JD,180,180,1,,90,0,nan,nan,2.81,0.01561,0.07581,,
+nhrl_mar25_3lb/W-27,smar25c6008-redflag-repeater,3,Red Flag,Repeater,,,0,TO,80,80,1,,55,0,nan,nan,2.518,0.03144,0.1992,,
+nhrl_mar25_3lb/W-27,smar25c6008-redflag-repeater,3,Repeater,Red Flag,,,1,TO,80,80,1,,65,0,nan,nan,0.502,0.006268,0.02604,,
+nhrl_mar25_3lb/W-29,smar25c6011-stingoperati-polywhiipv2,3,Sting Operation,Poly whiip v2,,,1,TO,30,16,0,1 steps of travel clear of the other robot (needs 20),1,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/W-29,smar25c6011-stingoperati-polywhiipv2,3,Poly whiip v2,Sting Operation,,,0,TO,30,16,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/W-31,smar25c6010-countforkula-count3rpunch,3,Count Forkula,Count3rPunch,,,0,JD,180,180,1,,37,0,nan,nan,15.57,0.08649,0.1776,,
+nhrl_mar25_3lb/W-31,smar25c6010-countforkula-count3rpunch,3,Count3rPunch,Count Forkula,,,1,JD,180,180,1,,47,0,nan,nan,10.24,0.05692,0.1748,,
 nhrl_mar25_3lb/W-33,smar25c5005-prince-redpanda,3,Prince,Red Panda,,,1,JD,180,180,1,,46,0,nan,nan,3.555,0.01975,0.07285,,
 nhrl_mar25_3lb/W-33,smar25c5005-prince-redpanda,3,Red Panda,Prince,,,0,JD,180,180,1,,33,0,nan,nan,26.14,0.1452,0.2388,,
 nhrl_mar25_3lb/W-35,smar25c5009-impakt-jellybaby,3,IMPAKT,Jelly Baby,,,1,JD,180,180,1,,29,0,nan,nan,56.32,0.3129,0.5107,,
@@ -2211,20 +2329,32 @@ nhrl_mar25_3lb/W-36,smar25c5008-elytra-ghastley,3,Elytra,Gh-Astley,,,1,KO,135,10
 nhrl_mar25_3lb/W-36,smar25c5008-elytra-ghastley,3,Gh-Astley,Elytra,,,0,KO,135,109.1,1,,27,0,nan,nan,5.434,0.04976,0.107,,
 nhrl_mar25_3lb/W-37,smar25c5007-thewallpt2-underdestruc,3,The Wall PT2,Under Destruction,,,1,JD,181,181,0,18 steps of travel clear of the other robot (needs 20),18,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/W-37,smar25c5007-thewallpt2-underdestruc,3,Under Destruction,The Wall PT2,,,0,JD,181,181,1,,76,0,nan,nan,15.36,0.08478,0.3841,,143.4-153.0:0.97
+nhrl_mar25_3lb/W-38,smar25c6007-knucklesandw-dollarstorep,3,Knuckle Sandwich,Dollar Store Punch,,,0,TO,26,19.3,0,9 steps of travel clear of the other robot (needs 20),9,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/W-38,smar25c6007-knucklesandw-dollarstorep,3,Dollar Store Punch,Knuckle Sandwich,,,1,TO,26,19.3,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/W-39,smar25c6006-mcbmastercon-caldera,3,MCB - Master Control Bot,Caldera,,,1,KO,137,123.4,1,,53,0,nan,nan,2.713,0.02195,0.1545,,10.5-18.9:0.84
+nhrl_mar25_3lb/W-39,smar25c6006-mcbmastercon-caldera,3,Caldera,MCB - Master Control Bot,,,0,KO,137,123.4,1,,30,0,nan,nan,7.309,0.05913,0.1012,,
+nhrl_mar25_3lb/W-40,smar25c6005-turbofiend-pipelinepunc,3,TurboFIEND,Pipeline Punch,,,1,TO,101,68.5,1,,29,0,nan,nan,2.309,0.03361,0.06489,,
+nhrl_mar25_3lb/W-40,smar25c6005-turbofiend-pipelinepunc,3,Pipeline Punch,TurboFIEND,,,0,TO,101,68.5,1,,41,0,nan,nan,0.6685,0.00973,0.04798,,
 nhrl_mar25_3lb/W-44,smar25c5006-eruption-g421violatio,3,Eruption,G421 Violation,,,1,JD,180,180,1,,66,0,nan,nan,5.562,0.0309,0.2851,,125.7-171.6:0.85
 nhrl_mar25_3lb/W-44,smar25c5006-eruption-g421violatio,3,G421 Violation,Eruption,,,0,JD,180,180,1,,70,0,nan,nan,4.685,0.02603,0.1116,,95.7-110.7:0.99 127.8-147.3:0.98
 nhrl_mar25_3lb/W-45,smar25c5004-thethrongler-repeater,3,The Throngler,Repeater,,,1,JD,180,180,1,,82,0,nan,nan,54.14,0.3008,0.5067,,
 nhrl_mar25_3lb/W-45,smar25c5004-thethrongler-repeater,3,Repeater,The Throngler,,,0,JD,180,180,1,,104,1,55.8,70.2,46.44,0.258,0.6937,55.8-66.9:0.67,153.9-169.2:0.98
+nhrl_mar25_3lb/W-46,smar25c6004-beansupremer-stingoperati,3,Bean Supreme Refried,Sting Operation,,,0,JD,180,180,1,,44,0,nan,nan,4.814,0.02675,0.07397,,
+nhrl_mar25_3lb/W-46,smar25c6004-beansupremer-stingoperati,3,Sting Operation,Bean Supreme Refried,,,1,JD,180,180,1,,59,0,nan,nan,11.36,0.06309,0.2793,,102.0-148.2:0.92
 nhrl_mar25_3lb/W-47,smar25c6003-zenith-count3rpunch,3,Zenith,Count3rPunch,,,0,JD,181,181,1,,33,0,nan,nan,26.54,0.1465,0.3305,,30.9-82.8:0.97
 nhrl_mar25_3lb/W-47,smar25c6003-zenith-count3rpunch,3,Count3rPunch,Zenith,,,1,JD,181,181,1,,66,0,nan,nan,18.64,0.1029,0.1954,,30.9-60.6:0.99
 nhrl_mar25_3lb/W-49,smar25c5001-basics-impakt,3,Basics,IMPAKT,,,0,TO,136,46.3,1,,27,0,nan,nan,0.9078,0.01952,0.03366,,
 nhrl_mar25_3lb/W-49,smar25c5001-basics-impakt,3,IMPAKT,Basics,,,1,TO,136,46.3,0,12 steps of travel clear of the other robot (needs 20),12,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/W-5,smar25c5010-fragmentx-eventhorizon,3,Fragment X,Event Horizon,,,1,JD,180,180,1,,61,0,nan,nan,13.54,0.07523,0.2257,,148.8-156.3:0.90
 nhrl_mar25_3lb/W-5,smar25c5010-fragmentx-eventhorizon,3,Event Horizon,Fragment X,,,0,JD,180,180,1,,45,0,nan,nan,20.32,0.1129,0.3531,,79.5-88.8:0.96 143.4-174.0:0.85
+nhrl_mar25_3lb/W-50,smar25c6001-elytra-thewallpt2,3,Elytra,The Wall PT2,,,0,JD,180,180,1,,138,0,nan,nan,1.062,0.005897,0.03521,,
+nhrl_mar25_3lb/W-50,smar25c6001-elytra-thewallpt2,3,The Wall PT2,Elytra,,,1,JD,180,180,1,,33,0,nan,nan,28.27,0.157,0.2093,,2.1-13.5:0.81
 nhrl_mar25_3lb/W-51,smar25c5003-dollarstorep-mcbmastercon,3,Dollar Store Punch,MCB - Master Control Bot,,,1,KO,121,106.4,1,,52,0,nan,nan,3.47,0.03258,0.5184,,91.2-102.3:0.80
 nhrl_mar25_3lb/W-51,smar25c5003-dollarstorep-mcbmastercon,3,MCB - Master Control Bot,Dollar Store Punch,,,0,KO,121,106.4,1,,37,0,nan,nan,22.06,0.2071,0.3898,,
 nhrl_mar25_3lb/W-53,smar25c5002-jackalope-vaportrail,3,Jackalope,Vapor Trail,,,1,KO,104,89.2,0,19 steps of travel clear of the other robot (needs 20),19,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/W-53,smar25c5002-jackalope-vaportrail,3,Vapor Trail,Jackalope,,,0,KO,104,89.2,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_mar25_3lb/W-55,smar25c6002-stingoperati-count3rpunch,3,Sting Operation,Count3rPunch,,,0,JD,180,180,1,,25,0,nan,nan,54.72,0.304,0.7673,,102.3-111.0:0.95
+nhrl_mar25_3lb/W-55,smar25c6002-stingoperati-count3rpunch,3,Count3rPunch,Sting Operation,,,1,JD,180,180,0,16 steps of travel clear of the other robot (needs 20),16,0,nan,nan,nan,nan,nan,,
 nhrl_mar25_3lb/W-7,smar25c5013-moneyshot-jellybaby,3,Money Shot,Jelly Baby,,,0,JD,180,180,1,,44,0,nan,nan,13.36,0.07423,0.4284,,138.0-143.1:0.85
 nhrl_mar25_3lb/W-7,smar25c5013-moneyshot-jellybaby,3,Jelly Baby,Money Shot,,,1,JD,180,180,1,,40,0,nan,nan,27.12,0.1507,0.2712,,
 nhrl_mar25_3lb/W-9,smar25c5012-flashpoint-ghastley,3,Flashpoint,Gh-Astley,,,0,JD,180,180,1,,147,0,nan,nan,13.56,0.07532,0.1578,,
@@ -2415,24 +2545,70 @@ nhrl_may25_30lb/W-5,r1may25027-waddles-deadrise,30,Waddles!,Deadrise,,,1,TO,49,4
 nhrl_may25_30lb/W-5,r1may25027-waddles-deadrise,30,Deadrise,Waddles!,,,0,TO,49,41.6,1,,39,0,nan,nan,0.8877,0.02129,0.07051,,
 nhrl_may25_30lb/W-6,r1may25026-ares-waddles,30,ARES,Waddles!,,,0,TO,62,55,1,,25,0,nan,nan,6.233,0.1129,0.2037,,
 nhrl_may25_30lb/W-6,r1may25026-ares-waddles,30,Waddles!,ARES,,,1,TO,62,55,0,14 steps of travel clear of the other robot (needs 20),14,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-0951abf452b44fc3,smay25c5038-underdestruc-windbreak,3,Under Destruction,Windbreak,,,1,JD,180,180,1,,89,0,nan,nan,2.629,0.0146,0.1074,,
+nhrl_may25_3lb/EX-0951abf452b44fc3,smay25c5038-underdestruc-windbreak,3,Windbreak,Under Destruction,,,0,JD,180,180,1,,106,0,nan,nan,57.4,0.3189,0.5041,,
+nhrl_may25_3lb/EX-0b01724bc63e4ee0,smay25c5018-galaxydestro-grond,3,Galaxy Destroyer,Grond,,,1,JD,180,180,1,,85,0,nan,nan,1.418,0.007875,0.02211,,
+nhrl_may25_3lb/EX-0b01724bc63e4ee0,smay25c5018-galaxydestro-grond,3,Grond,Galaxy Destroyer,,,0,JD,180,180,1,,88,0,nan,nan,4.023,0.02235,0.05773,,
+nhrl_may25_3lb/EX-42de9ffba9b24f65,smay25c5032-pinevictus-usagiusagius,3,Pinevictus,UsagiUsagiUsagi,,,1,TO,36,30,0,8 steps of travel clear of the other robot (needs 20),8,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-42de9ffba9b24f65,smay25c5032-pinevictus-usagiusagius,3,UsagiUsagiUsagi,Pinevictus,,,0,TO,36,30,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-4c4edcb4642c421a,smay25c5021-cookiecrumbl-midas,3,Cookie Crumbler,Midas,,,1,TO,50,26.4,0,14 steps of travel clear of the other robot (needs 20),14,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-4c4edcb4642c421a,smay25c5021-cookiecrumbl-midas,3,Midas,Cookie Crumbler,,,0,TO,50,26.4,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-59cb1f6076ec4cbb,smay25c5035-coldlightnin-ironhide,3,Cold Lightning,Ironhide,,,0,KO,87,19.3,0,13 steps of travel clear of the other robot (needs 20),13,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-59cb1f6076ec4cbb,smay25c5035-coldlightnin-ironhide,3,Ironhide,Cold Lightning,,,1,KO,87,19.3,0,11 steps of travel clear of the other robot (needs 20),11,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/EX-5a26040ff02843e7,a2uc-smay25c5016-bagheera-3,3,Bagheera,:3,,,1,TO,51,48.5,1,,25,0,nan,nan,2.576,0.053,0.1053,,
 nhrl_may25_3lb/EX-5a26040ff02843e7,a2uc-smay25c5016-bagheera-3,3,:3,Bagheera,,,0,TO,51,48.5,0,15 steps of travel clear of the other robot (needs 20),15,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/EX-6092a871a8fa407d,a2uc-smay25c6045-coldsnap-lilac,3,ColdSnap,Lilac,,,1,TO,85,48.6,1,,31,0,nan,nan,0.5271,0.01085,0.04831,,
 nhrl_may25_3lb/EX-6092a871a8fa407d,a2uc-smay25c6045-coldsnap-lilac,3,Lilac,ColdSnap,,,0,TO,85,48.6,0,15 steps of travel clear of the other robot (needs 20),15,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-6e3241b0217d4a1d,smay25c5028-redflag-shockwave,3,Red Flag,Shockwave,,,1,TO,33,31.3,0,16 steps of travel clear of the other robot (needs 20),16,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-6e3241b0217d4a1d,smay25c5028-redflag-shockwave,3,Shockwave,Red Flag,,,0,TO,33,31.3,0,9 steps of travel clear of the other robot (needs 20),9,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-6e70b44ab3934759,smay25c5024-equinox-attitudeadju,3,Equinox,Attitude Adjuster,,,1,TO,34,28.5,0,7 steps of travel clear of the other robot (needs 20),7,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-6e70b44ab3934759,smay25c5024-equinox-attitudeadju,3,Attitude Adjuster,Equinox,,,0,TO,34,28.5,0,11 steps of travel clear of the other robot (needs 20),11,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-7448fcdc0e8b4417,smay25c5027-mako-mondobizarro,3,Mako,Mondo Bizarro,,,1,JD,183,183,0,18 steps of travel clear of the other robot (needs 20),18,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-7448fcdc0e8b4417,smay25c5027-mako-mondobizarro,3,Mondo Bizarro,Mako,,,0,JD,183,183,0,11 steps of travel clear of the other robot (needs 20),11,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-7b665c93c28b4c33,smay25c5017-uhhh-redshift,3,Uhhh,Redshift,,,0,JD,180,180,1,,31,1,119.4,nan,31.35,0.1742,0.6744,119.4-124.5:0.67,10.8-72.6:0.98 75.9-88.8:0.73 146.7-180.0:1.00
+nhrl_may25_3lb/EX-7b665c93c28b4c33,smay25c5017-uhhh-redshift,3,Redshift,Uhhh,,,1,JD,180,180,1,,43,0,nan,nan,7.085,0.03936,0.2086,,0.0-50.1:0.99 58.8-92.1:0.94
+nhrl_may25_3lb/EX-7d0af03e60a34b91,smay25c5037-redpearl-airjail,3,Red Pearl,Air-Jail,,,0,JD,180,180,1,,47,0,nan,nan,22.09,0.1227,0.4079,,2.1-57.0:0.98 102.3-129.9:0.97
+nhrl_may25_3lb/EX-7d0af03e60a34b91,smay25c5037-redpearl-airjail,3,Air-Jail,Red Pearl,,,1,JD,180,180,1,,22,1,95.4,nan,15.45,0.08586,0.7102,95.4-107.1:0.69,0.0-89.7:0.97 112.2-157.8:1.00
+nhrl_may25_3lb/EX-86b5d758a10c473d,smay25c5015-prometheus-metalrush,3,Prometheus,Metal Rush,,,1,JD,180,180,1,,61,0,nan,nan,8.841,0.04911,0.1207,,
+nhrl_may25_3lb/EX-86b5d758a10c473d,smay25c5015-prometheus-metalrush,3,Metal Rush,Prometheus,,,0,JD,180,180,1,,52,0,nan,nan,28.03,0.1557,0.2669,,
+nhrl_may25_3lb/EX-8e25151f17fa4b44,smay25c5011-dimachaerus-verticalizer,3,Dimachaerus,Verticalizer,,,1,KO,167,111.5,1,,84,0,nan,nan,2.546,0.02282,0.05496,,
+nhrl_may25_3lb/EX-8e25151f17fa4b44,smay25c5011-dimachaerus-verticalizer,3,Verticalizer,Dimachaerus,,,0,KO,167,111.5,0,11 steps of travel clear of the other robot (needs 20),11,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/EX-92a84a907a9543b6,a2uc-smay25c6018-badluck-cookiecrumbl,3,Bad Luck,Cookie Crumbler,,,1,JD,180,180,1,,121,0,nan,nan,16.84,0.09355,0.2682,,
 nhrl_may25_3lb/EX-92a84a907a9543b6,a2uc-smay25c6018-badluck-cookiecrumbl,3,Cookie Crumbler,Bad Luck,,,0,JD,180,180,1,,97,1,91.8,nan,58.34,0.3241,0.8551,91.8-122.7:0.79,153.3-180.0:1.00
+nhrl_may25_3lb/EX-92c992a11948489a,smay25c5036-caldera-equinox,3,Caldera,Equinox,,,0,JD,181,181,1,,120,0,nan,nan,2.802,0.01547,0.04645,,
+nhrl_may25_3lb/EX-92c992a11948489a,smay25c5036-caldera-equinox,3,Equinox,Caldera,,,1,JD,181,181,1,,97,0,nan,nan,1.818,0.01003,0.05973,,
 nhrl_may25_3lb/EX-94fcfc07710749b9,a2uc-smay25c5020-vaportrail-badluck,3,Vapor Trail,Bad Luck,,,1,JD,181,181,1,,102,0,nan,nan,6.27,0.0346,0.09122,,
 nhrl_may25_3lb/EX-94fcfc07710749b9,a2uc-smay25c5020-vaportrail-badluck,3,Bad Luck,Vapor Trail,,,0,JD,181,181,1,,62,0,nan,nan,9.304,0.05135,0.143,,149.7-181.2:1.00
+nhrl_may25_3lb/EX-967c4fc19a0c4b24,smay25c5030-knucklesandw-floodgate,3,Knuckle Sandwich,Floodgate,,,1,TO,46,46,1,,20,0,nan,nan,5.887,0.1274,0.1644,,0.0-5.4:0.73
+nhrl_may25_3lb/EX-967c4fc19a0c4b24,smay25c5030-knucklesandw-floodgate,3,Floodgate,Knuckle Sandwich,,,0,TO,46,46,1,,43,0,nan,nan,0.5602,0.01212,0.05916,,
+nhrl_may25_3lb/EX-9767e6e5e7494fe0,smay25c5029-repeater-lordhumongou,3,Repeater,Lord Humongous,,,1,TO,36,34.3,1,,21,0,nan,nan,0.2031,0.005887,0.02819,,
+nhrl_may25_3lb/EX-9767e6e5e7494fe0,smay25c5029-repeater-lordhumongou,3,Lord Humongous,Repeater,,,0,TO,36,34.3,0,16 steps of travel clear of the other robot (needs 20),16,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/EX-a2d2bfb4c72e4152,a2uc-smay25c5014-projectlifto-tailspin,3,Project LiftOff,TAILSPIN,,,0,TO,40,40,1,,24,0,nan,nan,1.177,0.02927,0.07609,,
 nhrl_may25_3lb/EX-a2d2bfb4c72e4152,a2uc-smay25c5014-projectlifto-tailspin,3,TAILSPIN,Project LiftOff,,,1,TO,40,40,1,,37,0,nan,nan,0.6785,0.01688,0.05999,,
 nhrl_may25_3lb/EX-b2d0bbe725554615,a2uc-smay25c6048-grimripper-phobos,3,Grim Ripper,Phobos,,,1,KO,114,104.8,1,,81,0,nan,nan,3.695,0.03519,0.1544,,
 nhrl_may25_3lb/EX-b2d0bbe725554615,a2uc-smay25c6048-grimripper-phobos,3,Phobos,Grim Ripper,,,0,KO,114,104.8,1,,31,1,3,nan,26.84,0.2556,0.7788,3.0-17.4:0.75,37.8-105.0:0.86
 nhrl_may25_3lb/EX-b7f6c06866044289,a2uc-smay25c5026-underdestruc-grimripper,3,Under Destruction,Grim Ripper,,,1,JD,180,180,1,,96,0,nan,nan,1.69,0.00939,0.251,,113.1-174.3:1.00
 nhrl_may25_3lb/EX-b7f6c06866044289,a2uc-smay25c5026-underdestruc-grimripper,3,Grim Ripper,Under Destruction,,,0,JD,180,180,1,,154,0,nan,nan,1.487,0.008262,0.0301,,
+nhrl_may25_3lb/EX-bd93b3abca52438d,smay25c5039-iceblade-grond,3,IceBlade,Grond,,,1,KO,88,35.6,0,18 steps of travel clear of the other robot (needs 20),18,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-bd93b3abca52438d,smay25c5039-iceblade-grond,3,Grond,IceBlade,,,0,KO,88,35.6,1,,27,0,nan,nan,0.1503,0.00421,0.01436,,
 nhrl_may25_3lb/EX-c273c2d0832840a6,a2uc-smay25c6050-turbofiend-liberator,3,TurboFIEND,Liberator,,,1,TO,20,14.1,0,4 steps of travel clear of the other robot (needs 20),4,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/EX-c273c2d0832840a6,a2uc-smay25c6050-turbofiend-liberator,3,Liberator,TurboFIEND,,,0,TO,20,14.1,0,4 steps of travel clear of the other robot (needs 20),4,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-e7f772d2b3bd41fb,smay25c5013-mondobizarro-windbreak,3,Mondo Bizarro,Windbreak,,,1,KO,151,106.9,1,,95,0,nan,nan,0.2817,0.00263,0.02212,,
+nhrl_may25_3lb/EX-e7f772d2b3bd41fb,smay25c5013-mondobizarro-windbreak,3,Windbreak,Mondo Bizarro,,,0,KO,151,106.9,1,,49,0,nan,nan,2.391,0.02233,0.08239,,
+nhrl_may25_3lb/EX-ea8a924b82894aec,smay25c5031-jackalope-chaosupright,3,Jackalope,Chaos Upright,,,0,KO,104,39.1,1,,24,0,nan,nan,0.5944,0.01512,0.02985,,
+nhrl_may25_3lb/EX-ea8a924b82894aec,smay25c5031-jackalope-chaosupright,3,Chaos Upright,Jackalope,,,1,KO,104,39.1,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-f0b7454869854306,smay25c5025-basics-uhhh,3,Basics,Uhhh,,,1,KO,60,41.1,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-f0b7454869854306,smay25c5025-basics-uhhh,3,Uhhh,Basics,,,0,KO,60,41.1,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/EX-f147dcabe7fd4ac2,a2uc-smay25c5012-grimripper-gyro,3,Grim Ripper,Gyro,,,1,JD,180,180,1,,122,0,nan,nan,3.032,0.01684,0.1032,,
 nhrl_may25_3lb/EX-f147dcabe7fd4ac2,a2uc-smay25c5012-grimripper-gyro,3,Gyro,Grim Ripper,,,0,JD,180,180,1,,166,0,nan,nan,5.688,0.0316,0.06791,,
+nhrl_may25_3lb/EX-f5a4096b58504ef7,smay25c5019-metalrush-coldlightnin,3,Metal Rush,Cold Lightning,,,1,TO,64,16.1,0,4 steps of travel clear of the other robot (needs 20),4,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/EX-f5a4096b58504ef7,smay25c5019-metalrush-coldlightnin,3,Cold Lightning,Metal Rush,,,0,TO,64,16.1,0,2 steps of travel clear of the other robot (needs 20),2,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/W-13,smay25c5010-caldera-gordon,3,Caldera,Gordon,,,1,KO,142,83.2,1,,64,0,nan,nan,3.032,0.03635,0.08279,,
+nhrl_may25_3lb/W-13,smay25c5010-caldera-gordon,3,Gordon,Caldera,,,0,KO,142,83.2,1,,41,0,nan,nan,8.65,0.1037,0.2502,,
+nhrl_may25_3lb/W-15,smay25c5009-redflag-redshift,3,Red Flag,Redshift,,,0,TO,149,149,1,,47,0,nan,nan,6.056,0.04062,0.08431,,129.9-146.7:0.87
+nhrl_may25_3lb/W-15,smay25c5009-redflag-redshift,3,Redshift,Red Flag,,,1,TO,149,149,1,,23,0,nan,nan,28.36,0.1902,0.5591,,0.0-15.0:0.96 74.4-78.6:0.70
+nhrl_may25_3lb/W-17,smay25c5008-terminations-vanguard,3,Termination Shock,Vanguard,,,1,JD,180,180,1,,60,0,nan,nan,51.41,0.2856,0.407,,
+nhrl_may25_3lb/W-17,smay25c5008-terminations-vanguard,3,Vanguard,Termination Shock,,,0,JD,180,180,1,,103,0,nan,nan,2.461,0.01367,0.04886,,163.2-174.9:0.67
 nhrl_may25_3lb/W-21,a2uc-smay25c5007-grimripper-galaxydestro,3,Grim Ripper,Galaxy Destroyer,,,1,JD,181,181,1,,73,0,nan,nan,2.261,0.01248,0.05811,,
 nhrl_may25_3lb/W-21,a2uc-smay25c5007-grimripper-galaxydestro,3,Galaxy Destroyer,Grim Ripper,,,0,JD,181,181,1,,60,0,nan,nan,33.99,0.1876,0.5369,,91.5-111.3:0.91
 nhrl_may25_3lb/W-23,a2uc-smay25c6015-snowdrift-badluck,3,Snowdrift,Bad Luck,,,1,JD,180,180,1,,103,0,nan,nan,4.243,0.02357,0.1078,,0.0-15.6:0.98
@@ -2441,10 +2617,18 @@ nhrl_may25_3lb/W-31,a2uc-smay25c6012-coldsnap-uhhelp,3,ColdSnap,UH... help!!,,,1
 nhrl_may25_3lb/W-31,a2uc-smay25c6012-coldsnap-uhhelp,3,UH... help!!,ColdSnap,,,0,TO,45,35.9,0,2 steps of travel clear of the other robot (needs 20),2,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/W-34,a2uc-smay25c5004-vaportrail-tailspin,3,Vapor Trail,TAILSPIN,,,1,JD,180,180,1,,50,0,nan,nan,9.284,0.05158,0.1408,,
 nhrl_may25_3lb/W-34,a2uc-smay25c5004-vaportrail-tailspin,3,TAILSPIN,Vapor Trail,,,0,JD,180,180,1,,36,0,nan,nan,22.89,0.1272,0.2411,,75.9-81.3:0.83
+nhrl_may25_3lb/W-39,smay25c5005-stingoperati-redshift,3,Sting Operation,Redshift,,,1,TO,166,137.6,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/W-39,smay25c5005-stingoperati-redshift,3,Redshift,Sting Operation,,,0,TO,166,137.6,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/W-42,a2uc-smay25c5002-jellybaby-grimripper,3,Jelly Baby,Grim Ripper,,,1,KO,128,114.3,1,,60,0,nan,nan,2.015,0.01758,0.04126,,
 nhrl_may25_3lb/W-42,a2uc-smay25c5002-jellybaby-grimripper,3,Grim Ripper,Jelly Baby,,,0,KO,128,114.3,1,,30,0,nan,nan,1.144,0.009981,0.02653,,
+nhrl_may25_3lb/W-43,smay25c5006-brzrkr-snowdrift,3,BRZRKR,Snowdrift,,,0,KO,80,32.7,0,19 steps of travel clear of the other robot (needs 20),19,0,nan,nan,nan,nan,nan,,
+nhrl_may25_3lb/W-43,smay25c5006-brzrkr-snowdrift,3,Snowdrift,BRZRKR,,,1,KO,80,32.7,1,,28,0,nan,nan,7.521,0.23,0.2915,,
+nhrl_may25_3lb/W-46,smay25c5003-basics-ironhide,3,Basics,Ironhide,,,0,KO,87,71.9,1,,89,0,nan,nan,2.957,0.04107,0.432,,55.8-64.2:0.86
+nhrl_may25_3lb/W-46,smay25c5003-basics-ironhide,3,Ironhide,Basics,,,1,KO,87,71.9,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/W-47,a2uc-smay25c6006-pinevictus-coldsnap,3,Pinevictus,ColdSnap,,,0,KO,109,89.7,1,,57,0,nan,nan,2.116,0.02359,0.0965,,
 nhrl_may25_3lb/W-47,a2uc-smay25c6006-pinevictus-coldsnap,3,ColdSnap,Pinevictus,,,1,KO,109,89.7,1,,69,0,nan,nan,0.8111,0.009042,0.06005,,
+nhrl_may25_3lb/W-49,smay25c5001-vaportrail-serif,3,Vapor Trail,Serif,,,1,JD,180,180,1,,83,0,nan,nan,5.313,0.02952,0.1434,,0.0-5.4:0.56
+nhrl_may25_3lb/W-49,smay25c5001-vaportrail-serif,3,Serif,Vapor Trail,,,0,JD,180,180,0,0 steps of travel clear of the other robot (needs 20),0,0,nan,nan,nan,nan,nan,,
 nhrl_may25_3lb/W-55,a2uc-smay25c6003-ironhide-coldsnap,3,Ironhide,ColdSnap,,,0,KO,142,131.5,1,,30,0,nan,nan,6.03,0.04579,0.1575,,
 nhrl_may25_3lb/W-55,a2uc-smay25c6003-ironhide-coldsnap,3,ColdSnap,Ironhide,,,1,KO,142,131.5,1,,45,0,nan,nan,4.759,0.03614,0.07934,,
 nhrl_may25_fs/EX-87e97835f75c43ba,a2uc001-huey-openhell,3,Huey,OpenHELL,,,1,JD,180,180,1,,150,2,62.4,97.5,73.12,0.4062,1,62.4-86.4:0.86 119.7-157.5:0.91,0.0-38.7:0.99 43.8-62.1:0.88 158.4-171.3:0.95

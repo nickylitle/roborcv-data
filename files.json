@@ -1,13 +1,13 @@
 {
-  "fights.csv": 1932,
-  "hits.csv": 18365,
-  "quantities.csv": 280426,
-  "robot_hits.csv": 22808,
-  "events.csv": 22102,
-  "weapons.csv": 2708,
-  "spinups.csv": 4604,
+  "fights.csv": 2022,
+  "hits.csv": 19280,
+  "quantities.csv": 294230,
+  "robot_hits.csv": 23892,
+  "events.csv": 23121,
+  "weapons.csv": 2855,
+  "spinups.csv": 4866,
   "weapon_owners.csv": 5358,
-  "driving.csv": 3692,
-  "driving_hits.csv": 32246,
-  "drive_side.csv": 3692
+  "driving.csv": 3868,
+  "driving_hits.csv": 33864,
+  "drive_side.csv": 3876
 }
