@@ -3837,20 +3837,32 @@ nhrl_sep24_3lb/EX-1568981a9a9f49c1,ssep24c2031-slicedbread-ariabravo,3,Sliced Br
 nhrl_sep24_3lb/EX-1568981a9a9f49c1,ssep24c2031-slicedbread-ariabravo,3,Aria Bravo,Sliced Bread,,,0,TO,68,2.3,0,2 steps of travel clear of the other robot (needs 20),2,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-15f96423c2a54de8,ssep24c5025-repeater-bagheera,3,Repeater,Bagheera,,,1,TO,63,63,1,,75,0,nan,nan,0.3017,0.004789,0.02485,,
 nhrl_sep24_3lb/EX-15f96423c2a54de8,ssep24c5025-repeater-bagheera,3,Bagheera,Repeater,,,0,TO,63,63,1,,47,0,nan,nan,0.5717,0.009075,0.05232,,
+nhrl_sep24_3lb/EX-2223f3577a1f45e7,ssep24c5038-psiphi-lethalpancak,3,Psi Phi,Lethal pancake,,,0,KO,91,63,1,,45,0,nan,nan,3.95,0.0624,0.2026,,
+nhrl_sep24_3lb/EX-2223f3577a1f45e7,ssep24c5038-psiphi-lethalpancak,3,Lethal pancake,Psi Phi,,,1,KO,91,63,1,,39,0,nan,nan,1.579,0.02494,0.05528,,
 nhrl_sep24_3lb/EX-2294032cbb54447b,ssep24c5015-summit-anubis,3,Summit,Anubis,,,0,KO,88,32.3,1,,20,0,nan,nan,0.2647,0.008169,0.03547,,
 nhrl_sep24_3lb/EX-2294032cbb54447b,ssep24c5015-summit-anubis,3,Anubis,Summit,,,1,KO,88,32.3,1,,21,0,nan,nan,0.3018,0.009314,0.02514,,
+nhrl_sep24_3lb/EX-272e12cab6374707,ssep24c5045-polywhiipv2-meddlesomesw,3,Poly whiip V2,Meddlesome Swan II,,,1,TO,32,7.6,0,6 steps of travel clear of the other robot (needs 20),6,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-272e12cab6374707,ssep24c5045-polywhiipv2-meddlesomesw,3,Meddlesome Swan II,Poly whiip V2,,,0,TO,32,7.6,0,4 steps of travel clear of the other robot (needs 20),4,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-2bcbbfe12a67449f,ssep24c2020-cheezegrater-ariabravo,3,Cheeze Grater,Aria Bravo,,,1,JD,93,93,1,,29,0,nan,nan,2.48,0.02667,0.06559,,56.4-87.9:0.99
 nhrl_sep24_3lb/EX-2bcbbfe12a67449f,ssep24c2020-cheezegrater-ariabravo,3,Aria Bravo,Cheeze Grater,,,0,JD,93,93,0,12 steps of travel clear of the other robot (needs 20),12,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-2ee13576985e4e6a,ssep24c5030-hyperdrive-kasper,3,Hyperdrive,Kasper,,,0,JD,180,180,1,,98,0,nan,nan,10.38,0.05767,0.1651,,
 nhrl_sep24_3lb/EX-2ee13576985e4e6a,ssep24c5030-hyperdrive-kasper,3,Kasper,Hyperdrive,,,1,JD,180,180,1,,84,0,nan,nan,12.54,0.06968,0.1817,,125.1-131.1:0.58 164.4-175.5:0.97
 nhrl_sep24_3lb/EX-31d80c7114fe4724,a2uc-ssep24c5033-chubbytabby-swarm,3,Chubby Tabby,Swarm,,,1,TO,52,33.3,1,,36,0,nan,nan,1.474,0.04427,0.09866,,27.0-33.3:0.79
 nhrl_sep24_3lb/EX-31d80c7114fe4724,a2uc-ssep24c5033-chubbytabby-swarm,3,Swarm,Chubby Tabby,,,0,TO,52,33.3,0,2 steps of travel clear of the other robot (needs 20),2,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-34a9bd3cd246407a,ssep24c5041-meanbeanpart-knucklesandw,3,Mean Bean Part Two,Knuckle Sandwich,,,0,TO,61,60.9,1,,84,0,nan,nan,0.3571,0.005864,0.03084,,
+nhrl_sep24_3lb/EX-34a9bd3cd246407a,ssep24c5041-meanbeanpart-knucklesandw,3,Knuckle Sandwich,Mean Bean Part Two,,,1,TO,61,60.9,1,,26,0,nan,nan,1.264,0.02075,0.07435,,
 nhrl_sep24_3lb/EX-3a89a847beed49a7,ssep24c2036-spitfire-tabbyduo,3,SpitFire,Tabby Duo,,,1,KO,71,69.4,0,7 steps of travel clear of the other robot (needs 20),7,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-3a89a847beed49a7,ssep24c2036-spitfire-tabbyduo,3,Tabby Duo,SpitFire,,,0,KO,71,69.4,1,,21,0,nan,nan,18.62,0.2676,0.6549,,28.2-36.9:0.89
 nhrl_sep24_3lb/EX-3c1863211cf64ea3,ssep24c5024-slicedbread-basics,3,Sliced Bread,Basics,,,0,JD,180,180,1,,107,0,nan,nan,2.516,0.01398,0.09222,,77.4-89.1:0.87
 nhrl_sep24_3lb/EX-3c1863211cf64ea3,ssep24c5024-slicedbread-basics,3,Basics,Sliced Bread,,,1,JD,180,180,1,,109,0,nan,nan,1.495,0.008304,0.08081,,68.7-89.1:0.94
+nhrl_sep24_3lb/EX-455dd84b69a24522,ssep24c5039-devolver-silverwind,3,Devolver,Silver Wind,,,1,TO,14,7.8,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-455dd84b69a24522,ssep24c5039-devolver-silverwind,3,Silver Wind,Devolver,,,0,TO,14,7.8,0,4 steps of travel clear of the other robot (needs 20),4,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-4ffa2f9917e0447f,ssep24c2032-cybot-smeeeeeeeeee,3,CyBot,SMEEEEEEEEEEEE,,,1,JD,180,180,1,,75,1,118.5,nan,68.92,0.3829,0.8308,118.5-177.3:0.73,
 nhrl_sep24_3lb/EX-4ffa2f9917e0447f,ssep24c2032-cybot-smeeeeeeeeee,3,SMEEEEEEEEEEEE,CyBot,,,0,JD,180,180,1,,21,0,nan,nan,3.69,0.0205,0.08795,,0.9-57.0:0.97 173.1-180.0:0.65
+nhrl_sep24_3lb/EX-52ea286460584f9a,ssep24c5046-chestpop-powersurgeii,3,ChestPop!,Power Surge III,,,0,TO,54,40.9,0,14 steps of travel clear of the other robot (needs 20),14,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-52ea286460584f9a,ssep24c5046-chestpop-powersurgeii,3,Power Surge III,ChestPop!,,,1,TO,54,40.9,1,,21,0,nan,nan,0.4178,0.01016,0.03316,,
+nhrl_sep24_3lb/EX-5db36aa676bf46b1,ssep24c5044-hyperdrive-thewallpt2,3,Hyperdrive,THE WALL PT2,,,1,KO,98,34.4,1,,52,0,nan,nan,1.932,0.05599,0.1244,,
+nhrl_sep24_3lb/EX-5db36aa676bf46b1,ssep24c5044-hyperdrive-thewallpt2,3,THE WALL PT2,Hyperdrive,,,0,KO,98,34.4,1,,27,0,nan,nan,3.69,0.107,0.1489,,
 nhrl_sep24_3lb/EX-5e813ed20394487e,ssep24c2025-halflife-triharder,3,Half-life,Tri-Harder,,,1,JD,243,243,1,,39,0,nan,nan,9.588,0.03946,0.1152,,91.2-128.7:0.99
 nhrl_sep24_3lb/EX-5e813ed20394487e,ssep24c2025-halflife-triharder,3,Tri-Harder,Half-life,,,0,JD,243,243,1,,34,1,166.5,219.3,43.73,0.18,0.8244,166.5-181.8:0.79,91.2-165.0:1.00 236.7-243.0:0.99
 nhrl_sep24_3lb/EX-5fa06a83942e42d9,ssep24c5029-boombox-tabbyduo,3,BOOMbox,Tabby Duo,,,1,TO,68,65,1,,40,0,nan,nan,1.448,0.02225,0.07276,,
@@ -3859,10 +3871,14 @@ nhrl_sep24_3lb/EX-70489895c1fd46f8,ssep24c5016-cybot-psiphi,3,CyBot,Psi Phi,,,0,
 nhrl_sep24_3lb/EX-70489895c1fd46f8,ssep24c5016-cybot-psiphi,3,Psi Phi,CyBot,,,1,KO,89,89,1,,27,0,nan,nan,9.827,0.1103,0.1734,,
 nhrl_sep24_3lb/EX-7306e24a21284614,ssep24c2026-smeeeeeeeeee-2hot2bot,3,SMEEEEEEEEEEEE,2 Hot 2 Bot,,,1,JD,180,180,1,,84,0,nan,nan,2.685,0.01492,0.09039,,155.7-164.4:0.94
 nhrl_sep24_3lb/EX-7306e24a21284614,ssep24c2026-smeeeeeeeeee-2hot2bot,3,2 Hot 2 Bot,SMEEEEEEEEEEEE,,,0,JD,180,180,1,,49,0,nan,nan,20.49,0.1138,0.2634,,
+nhrl_sep24_3lb/EX-74f7f9e0bc814ada,ssep24c5037-seadragonsro-lightwave,3,Sea Dragon's Roar,Lightwave,,,1,JD,180,180,1,,92,0,nan,nan,20.48,0.1138,0.4055,,
+nhrl_sep24_3lb/EX-74f7f9e0bc814ada,ssep24c5037-seadragonsro-lightwave,3,Lightwave,Sea Dragon's Roar,,,0,JD,180,180,1,,82,0,nan,nan,29.69,0.1649,0.3052,,
 nhrl_sep24_3lb/EX-8f5e3f8a014448c7,ssep24c2038-silentspring-xanadu,3,Silent Spring,Xanadu,,,0,JD,180,180,1,,116,0,nan,nan,0.6336,0.00352,0.03782,,0.0-48.3:0.99 161.1-168.6:0.80
 nhrl_sep24_3lb/EX-8f5e3f8a014448c7,ssep24c2038-silentspring-xanadu,3,Xanadu,Silent Spring,,,1,JD,180,180,1,,69,0,nan,nan,10.7,0.05944,0.168,,0.0-47.4:0.99 168.3-173.1:0.72
 nhrl_sep24_3lb/EX-8fb13938cf7f4ca7,ssep24c2033-reflex-squeegee,3,Reflex,Squeegee,,,1,JD,180,180,1,,70,0,nan,nan,10.53,0.05852,0.371,,1.2-31.2:0.99 70.2-77.1:0.87 145.5-162.3:0.98
 nhrl_sep24_3lb/EX-8fb13938cf7f4ca7,ssep24c2033-reflex-squeegee,3,Squeegee,Reflex,,,0,JD,180,180,1,,32,0,nan,nan,16.19,0.08992,0.2929,,0.0-54.0:0.91 68.7-84.0:0.98 136.8-156.3:0.92
+nhrl_sep24_3lb/EX-9c29f8b0760642d9,ssep24c5032-iceblade-polywhiipv2,3,Ice Blade,Poly whiip V2,,,0,JD,180,180,1,,75,1,135.6,nan,56.09,0.3116,0.7702,135.6-162.9:0.74,
+nhrl_sep24_3lb/EX-9c29f8b0760642d9,ssep24c5032-iceblade-polywhiipv2,3,Poly whiip V2,Ice Blade,,,1,JD,180,180,1,,45,0,nan,nan,17.41,0.09672,0.2136,,
 nhrl_sep24_3lb/EX-9e53c7537d404ae0,ssep24c5023-gemini-karoomba,3,Gemini,Karoomba,,,0,JD,180,180,1,,212,2,23.4,86.7,60.65,0.337,0.9888,23.4-38.7:0.56 55.8-86.7:0.87,39.0-50.1:0.91
 nhrl_sep24_3lb/EX-9e53c7537d404ae0,ssep24c5023-gemini-karoomba,3,Karoomba,Gemini,,,1,JD,180,180,1,,120,0,nan,nan,2.835,0.01575,0.05136,,0.0-63.0:0.80
 nhrl_sep24_3lb/EX-a4d41fbb605f49bd,a2uc-ssep24c2037-acro-bloodymary,3,ACRO,Bloody Mary,,,1,TO,109,94.1,1,,83,0,nan,nan,4.514,0.04792,0.2509,,
@@ -3883,16 +3899,24 @@ nhrl_sep24_3lb/EX-cc0e7cae65514bbb,ssep24c5031-frostbite-meddlesomesw,3,Frostbit
 nhrl_sep24_3lb/EX-cc0e7cae65514bbb,ssep24c5031-frostbite-meddlesomesw,3,Meddlesome Swan II,Frostbite,,,0,TO,5,5,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-d2698c5251b249fa,ssep24c5020-hyperdrive-boombox,3,Hyperdrive,BOOMbox,,,1,KO,69,22.5,0,13 steps of travel clear of the other robot (needs 20),13,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-d2698c5251b249fa,ssep24c5020-hyperdrive-boombox,3,BOOMbox,Hyperdrive,,,0,KO,69,22.5,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-d3820f47719840c1,ssep24c5040-prince-notsure,3,Prince,Not Sure,,,1,KO,30,25.8,0,9 steps of travel clear of the other robot (needs 20),9,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-d3820f47719840c1,ssep24c5040-prince-notsure,3,Not Sure,Prince,,,0,KO,30,25.8,1,,31,0,nan,nan,0.04224,0.001637,0.01194,,
 nhrl_sep24_3lb/EX-dcf06827cfe8465c,ssep24c5017-timber-thewallpt2,3,Timber,THE WALL PT2,,,0,KO,69,36.1,0,0 steps of travel clear of the other robot (needs 20),0,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-dcf06827cfe8465c,ssep24c5017-timber-thewallpt2,3,THE WALL PT2,Timber,,,1,KO,69,36.1,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-e04f0323c0f843d1,ssep24c5019-blindside-singularity,3,Blindside,Singularity,,,0,TO,50,42.3,1,,28,0,nan,nan,2.684,0.06302,0.2263,,19.8-35.1:0.92
 nhrl_sep24_3lb/EX-e04f0323c0f843d1,ssep24c5019-blindside-singularity,3,Singularity,Blindside,,,1,TO,50,42.3,0,3 steps of travel clear of the other robot (needs 20),3,0,nan,nan,nan,nan,nan,,
+nhrl_sep24_3lb/EX-e054d2509e4b4554,ssep24c5043-boombox-timber,3,BOOMbox,Timber,,,0,TO,85,85,1,,21,0,nan,nan,2.015,0.02365,0.1255,,14.4-41.4:0.87 57.0-82.2:0.95
+nhrl_sep24_3lb/EX-e054d2509e4b4554,ssep24c5043-boombox-timber,3,Timber,BOOMbox,,,1,TO,85,85,1,,32,1,64.2,nan,16.52,0.1939,0.6223,64.2-79.2:0.61,52.8-63.0:0.62 79.8-85.2:0.86
 nhrl_sep24_3lb/EX-e19332a3031a4dc5,ssep24c5018-devolver-redflag,3,Devolver,Red Flag,,,0,TO,127,113.8,1,,43,0,nan,nan,4.556,0.03997,0.1182,,0.0-9.3:0.98
 nhrl_sep24_3lb/EX-e19332a3031a4dc5,ssep24c5018-devolver-redflag,3,Red Flag,Devolver,,,1,TO,127,113.8,1,,22,0,nan,nan,16.53,0.145,0.2612,,0.0-10.2:0.97 37.8-44.1:0.97
+nhrl_sep24_3lb/EX-e570849e6b69462a,ssep24c5035-triharder-cloud9,3,Tri-Harder,Cloud9,,,1,KO,72,52,1,,24,0,nan,nan,2.47,0.04731,0.2805,,33.0-44.1:0.94
+nhrl_sep24_3lb/EX-e570849e6b69462a,ssep24c5035-triharder-cloud9,3,Cloud9,Tri-Harder,,,0,KO,72,52,1,,27,0,nan,nan,3.528,0.06758,0.2805,,27.0-35.4:0.54
 nhrl_sep24_3lb/EX-e641265d7e804147,ssep24c2029-timber-spitfire,3,Timber,SpitFire,,,0,TO,34,31.5,0,5 steps of travel clear of the other robot (needs 20),5,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-e641265d7e804147,ssep24c2029-timber-spitfire,3,SpitFire,Timber,,,1,TO,34,31.5,0,2 steps of travel clear of the other robot (needs 20),2,0,nan,nan,nan,nan,nan,,
 nhrl_sep24_3lb/EX-e741ca46108b409a,ssep24c2035-impactlab-zathrusbeast,3,Impact Lab,Zathrus Beast of Burden,,,1,JD,180,180,1,,137,1,59.1,nan,92.58,0.5143,0.9434,59.1-150.9:0.89,159.3-180.0:1.00
 nhrl_sep24_3lb/EX-e741ca46108b409a,ssep24c2035-impactlab-zathrusbeast,3,Zathrus Beast of Burden,Impact Lab,,,0,JD,180,180,1,,72,0,nan,nan,2.734,0.01519,0.1018,,7.2-34.2:0.98
+nhrl_sep24_3lb/EX-e9ca8f3434f74d8b,ssep24c5036-tokyodrisk-endpoint,3,Tokyo Drisk,Endpoint,,,0,JD,181,181,1,,40,0,nan,nan,7.833,0.04323,0.08194,,173.1-179.7:0.98
+nhrl_sep24_3lb/EX-e9ca8f3434f74d8b,ssep24c5036-tokyodrisk-endpoint,3,Endpoint,Tokyo Drisk,,,1,JD,181,181,1,,50,1,68.4,120.6,55.29,0.3051,0.8172,68.4-102.3:0.79,52.5-68.1:0.76 157.2-163.2:0.59
 nhrl_sep24_3lb/EX-edeb50ac17974998,ssep24c2023-iceblade-silentspring,3,Ice Blade,Silent Spring,,,0,TO,143,138.7,1,,113,0,nan,nan,3.211,0.02312,0.06476,,
 nhrl_sep24_3lb/EX-edeb50ac17974998,ssep24c2023-iceblade-silentspring,3,Silent Spring,Ice Blade,,,1,TO,143,138.7,1,,74,1,73.2,nan,68.06,0.49,0.9412,73.2-138.3:0.78,63.9-72.9:0.77
 nhrl_sep24_3lb/EX-f44f4ea234d94238,ssep24c2034-singularity-frank,3,Singularity,Frank,,,0,JD,180,180,0,10 steps of travel clear of the other robot (needs 20),10,0,nan,nan,nan,nan,nan,,
